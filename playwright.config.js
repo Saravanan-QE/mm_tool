@@ -6,7 +6,7 @@ module.exports = defineConfig({
   timeout: 30_000,
   fullyParallel: true,
   workers: process.env.CI ? 2 : 4, // python http.server drops connections under heavier load
-  retries: process.env.CI ? 1 : 0,
+  retries: 1, // the python test server occasionally drops a connection under parallel load
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: 'http://127.0.0.1:4173',
