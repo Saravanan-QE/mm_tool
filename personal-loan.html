@@ -439,7 +439,7 @@
         let emiChart;
         window.onload = function () {
             const ctx = document.getElementById('emiChart').getContext('2d');
-            emiChart = new Chart(ctx, chartConfig);
+            if (typeof Chart !== 'undefined') emiChart = new Chart(ctx, chartConfig);
             updateDeadlines();
             updateProgress();
             validateInputs();
@@ -610,9 +610,8 @@
                 document.getElementById('personalLoanResult').innerHTML = result;
 
                 // Update Chart
-                emiChart.data.datasets[0].data = [amount, totalInterest];
-                emiChart.update();
-
+                if (emiChart) emiChart.data.datasets[0].data = [amount, totalInterest];
+                if (emiChart) emiChart.update();
                 // Generate Repayment Schedule
                 let schedule = generateRepaymentSchedule(amount, rate, repaymentMonths, emi);
                 let tbody = document.querySelector('#scheduleTable tbody');
@@ -701,8 +700,8 @@
             document.querySelector('.toggle-schedule').textContent = 'Show Repayment Schedule';
             document.getElementById('calcButton').disabled = true;
             document.querySelector('#scheduleTable tbody').innerHTML = '';
-            emiChart.data.datasets[0].data = [0, 0];
-            emiChart.update();
+            if (emiChart) emiChart.data.datasets[0].data = [0, 0];
+            if (emiChart) emiChart.update();
             updateProgress();
             validateInputs();
         }

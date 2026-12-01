@@ -405,7 +405,7 @@
         let sipChart;
         window.onload = function () {
             const canvas = document.getElementById('sipChart');
-            if (canvas) {
+            if (canvas && typeof Chart !== 'undefined') {
                 const ctx = canvas.getContext('2d');
                 sipChart = new Chart(ctx, chartConfig);
             }
@@ -500,8 +500,8 @@
 
             // Update Chart
             if (sipChart) {
-                sipChart.data.datasets[0].data = [totalInvested, profit];
-                sipChart.update();
+                if (sipChart) sipChart.data.datasets[0].data = [totalInvested, profit];
+                if (sipChart) sipChart.update();
             }
 
             resultsCard.classList.remove('hidden');
@@ -522,8 +522,8 @@
             document.getElementById('tenure').value = '5';
             document.getElementById('resultsCard').classList.add('hidden');
             if (sipChart) {
-                sipChart.data.datasets[0].data = [0, 0];
-                sipChart.update();
+                if (sipChart) sipChart.data.datasets[0].data = [0, 0];
+                if (sipChart) sipChart.update();
             }
             validateInputs();
         }

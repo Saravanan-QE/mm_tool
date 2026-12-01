@@ -5,7 +5,7 @@ const calculators = require('./calculators.json');
 const BAD_OUTPUT = /\bNaN\b|Infinity|undefined|\[object Object\]/;
 
 /** Open a page and record JS errors raised by the site's own code. */
-async function openPage(page, file) {
+async function openPage(page, file, { blockCdn = false } = {}) {
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => {
@@ -16,7 +16,10 @@ async function openPage(page, file) {
   });
   // Block third-party requests (ads, analytics, fonts) so tests are fast and deterministic,
   // but let JS libraries from public CDNs (Chart.js etc.) load because calculators depend on them.
-  await page.route(/^https?:\/\/(?!127\.0\.0\.1|cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|unpkg\.com)/, (r) => r.abort());
+  const external = blockCdn
+    ? /^https?:\/\/(?!127\.0\.0\.1)/
+    : /^https?:\/\/(?!127\.0\.0\.1|cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|unpkg\.com)/;
+  await page.route(external, (r) => r.abort());
   await page.goto('/' + file, { waitUntil: 'domcontentloaded' });
   return errors;
 }

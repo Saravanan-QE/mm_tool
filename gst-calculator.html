@@ -412,7 +412,7 @@
         let taxChart;
         window.onload = function () {
             const ctx = document.getElementById('taxChart')?.getContext('2d');
-            if (ctx) taxChart = new Chart(ctx, chartConfig);
+            if (ctx && typeof Chart !== 'undefined') taxChart = new Chart(ctx, chartConfig);
             validateInputs();
             document.querySelectorAll('input, select').forEach(input => {
                 input?.addEventListener('input', () => {
@@ -531,9 +531,8 @@
                 resultsCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
 
                 // Update chart
-                taxChart.data.datasets[0].data = [totalTax, interest, totalLateFee];
-                taxChart.update();
-
+                if (taxChart) taxChart.data.datasets[0].data = [totalTax, interest, totalLateFee];
+                if (taxChart) taxChart.update();
                 calcButton.innerHTML = 'Calculate Penalty';
                 calcButton.classList.remove('loading');
                 gtag('event', 'calculate_gst_penalty', {
@@ -557,8 +556,8 @@
             document.getElementById('errorMessage').style.display = 'none';
             document.getElementById('resultsCard').classList.add('hidden');
             if (taxChart) {
-                taxChart.data.datasets[0].data = [0, 0, 0];
-                taxChart.update();
+                if (taxChart) taxChart.data.datasets[0].data = [0, 0, 0];
+                if (taxChart) taxChart.update();
             }
             validateInputs();
         }

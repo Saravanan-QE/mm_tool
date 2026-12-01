@@ -53,3 +53,24 @@ for (const [file, { fn, num }] of Object.entries(calculators)) {
     }
   });
 }
+
+// Ad blockers and flaky networks can stop Chart.js loading from the CDN.
+// The calculators must still work (results shown, no JS errors); only the chart is missing.
+const CHART_PAGES = ['budget-planner.html', 'capital-gains.html', 'educational-loan.html', 'epf-calculators.html',
+  'gst-calculator.html', 'income-tax.html', 'personal-loan.html', 'retirement.html', 'sip.html'];
+
+test.describe('works when Chart.js is blocked', () => {
+  for (const file of CHART_PAGES) {
+    test(file, async ({ page }) => {
+      const errors = await openPage(page, file, { blockCdn: true });
+      await page.waitForLoadState('load');
+      await prefill(page, file);
+      expect(await clickCalculate(page, calculators[file].fn[0])).toBe('clicked');
+      await page.waitForTimeout(1500); // some pages write results in a setTimeout
+      const text = await mainText(page);
+      expect(text).not.toMatch(BAD_OUTPUT);
+      expect(text).toMatch(/₹\s?[\d,]+|\d+(\.\d+)?\s?%/);
+      expect(errors, errors.join('\n')).toEqual([]);
+    });
+  }
+});

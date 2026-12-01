@@ -522,7 +522,7 @@
         let taxChart;
         window.onload = function () {
             const ctx = document.getElementById('taxChart')?.getContext('2d');
-            if (ctx) {
+            if (ctx && typeof Chart !== 'undefined') {
                 try {
                     taxChart = new Chart(ctx, chartConfig);
                 } catch (e) {
@@ -844,8 +844,8 @@
                         <div><span>Standard Deduction (New)</span><span>₹${formatIndianNumber(standardDeductionNew)}</span></div>
                     `;
 
-                    taxChart.data.datasets[0].data = [oldTax, newTax];
-                    taxChart.data.labels = ['Old Regime', 'New Regime'];
+                    if (taxChart) taxChart.data.datasets[0].data = [oldTax, newTax];
+                    if (taxChart) taxChart.data.labels = ['Old Regime', 'New Regime'];
                     document.querySelector('.chart-container').style.display = 'block';
                 } else if (taxRegime === 'new') {
                     headline = `₹${formatIndianNumber(newTax)}`;
@@ -877,9 +877,8 @@
                 document.getElementById('taxHeadline').textContent = headline;
                 document.getElementById('taxResult').innerHTML = resultHtml;
 
-                taxChart.data.datasets[0].data = [oldTax, newTax];
-                taxChart.update();
-
+                if (taxChart) taxChart.data.datasets[0].data = [oldTax, newTax];
+                if (taxChart) taxChart.update();
                 resultsCard.classList.remove('hidden');
                 if (calcButton) calcButton.classList.remove('loading');
 
@@ -917,8 +916,8 @@
             const calcButton = document.getElementById('calcButton');
             if (calcButton) calcButton.disabled = true;
             if (taxChart) {
-                taxChart.data.datasets[0].data = [0, 0];
-                taxChart.update();
+                if (taxChart) taxChart.data.datasets[0].data = [0, 0];
+                if (taxChart) taxChart.update();
             }
             updateProgress();
             handleRegimeChange(); // Also resets visibility of sections

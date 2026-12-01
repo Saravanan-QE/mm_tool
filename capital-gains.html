@@ -427,7 +427,7 @@
         let taxChart;
         window.onload = function () {
             const ctx = document.getElementById('taxChart')?.getContext('2d');
-            if (ctx) taxChart = new Chart(ctx, chartConfig);
+            if (ctx && typeof Chart !== 'undefined') taxChart = new Chart(ctx, chartConfig);
             validateInputs();
             toggleIndexation();
             document.querySelectorAll('input, select').forEach(input => {
@@ -669,9 +669,8 @@
                 document.getElementById('resultsCard').classList.remove('hidden');
 
                 // Update Chart
-                taxChart.data.datasets[0].data = [baseTax, surcharge, cess];
-                taxChart.update();
-
+                if (taxChart) taxChart.data.datasets[0].data = [baseTax, surcharge, cess];
+                if (taxChart) taxChart.update();
                 // Restore Button State
                 calcButton.innerHTML = 'Calculate Tax';
                 calcButton.classList.remove('loading');
@@ -701,8 +700,8 @@
             document.getElementById('errorMessage').style.display = 'none';
             document.getElementById('resultsCard').classList.add('hidden');
             if (taxChart) {
-                taxChart.data.datasets[0].data = [0, 0, 0];
-                taxChart.update();
+                if (taxChart) taxChart.data.datasets[0].data = [0, 0, 0];
+                if (taxChart) taxChart.update();
             }
             validateInputs();
             toggleIndexation();

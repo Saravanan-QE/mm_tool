@@ -385,7 +385,7 @@
 
         function updateChart(categories) {
             const ctx = document.getElementById('budgetChart');
-            if (!ctx) return;
+            if (!ctx || typeof Chart === 'undefined') return; // chart library may be blocked
 
             if (budgetChart) budgetChart.destroy();
 
