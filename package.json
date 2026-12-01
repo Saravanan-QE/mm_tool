@@ -1,0 +1,13 @@
+{
+  "name": "moneymindtool-e2e",
+  "private": true,
+  "description": "Playwright end-to-end tests for MoneyMindTool calculators",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test tests/smoke.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0"
+  }
+}

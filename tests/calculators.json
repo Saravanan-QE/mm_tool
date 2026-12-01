@@ -1,0 +1,437 @@
+{
+ "baby-savings-goal.html": {
+  "fn": [
+   "calculateBabySavings"
+  ],
+  "num": [
+   "currentAge",
+   "targetAge",
+   "goalAmount",
+   "inflation",
+   "returnRate",
+   "currentSavings"
+  ]
+ },
+ "budget-planner.html": {
+  "fn": [
+   "calculateBudget"
+  ],
+  "num": [
+   "monthlyIncome",
+   "housing",
+   "food",
+   "utilities",
+   "transport",
+   "entertainment",
+   "insurance",
+   "savings"
+  ]
+ },
+ "cagr-calculator.html": {
+  "fn": [
+   "calcCAGR",
+   "calcReverse"
+  ],
+  "num": [
+   "initialValue",
+   "finalValue",
+   "years",
+   "revInitial",
+   "revCagr",
+   "revYears"
+  ]
+ },
+ "capital-gains.html": {
+  "fn": [
+   "calculateCapitalGains"
+  ],
+  "num": [
+   "purchaseCost",
+   "saleValue",
+   "exemption",
+   "totalIncome"
+  ]
+ },
+ "car-loan.html": {
+  "fn": [
+   "calculateCarLoan"
+  ],
+  "num": [
+   "loanAmount",
+   "interestRate",
+   "tenure"
+  ]
+ },
+ "child-education-corpus.html": {
+  "fn": [
+   "calculateEducationCorpus"
+  ],
+  "num": [
+   "currentAge",
+   "studyAge",
+   "currentCost",
+   "eduInflation",
+   "returnRate",
+   "currentSavings"
+  ]
+ },
+ "compound-interest.html": {
+  "fn": [
+   "calcCI"
+  ],
+  "num": [
+   "ciPrincipal",
+   "ciRate",
+   "ciYears",
+   "ciMonths"
+  ]
+ },
+ "educational-loan.html": {
+  "fn": [
+   "calcEducationLoan"
+  ],
+  "num": [
+   "educationLoanAmount",
+   "educationLoanRate",
+   "educationLoanTenure",
+   "moratoriumPeriod"
+  ]
+ },
+ "elss-calculator.html": {
+  "fn": [
+   "calculateELSS"
+  ],
+  "num": [
+   "monthlySIP",
+   "returnRate",
+   "tenure"
+  ]
+ },
+ "emergency-fund.html": {
+  "fn": [
+   "calculateEmergencyFund"
+  ],
+  "num": [
+   "monthlyExpenses",
+   "months",
+   "currentSavings",
+   "returnRate",
+   "buildMonths"
+  ]
+ },
+ "emi-calculator.html": {
+  "fn": [
+   "calcEMI"
+  ],
+  "num": [
+   "loanAmount",
+   "interestRate",
+   "loanTenure"
+  ]
+ },
+ "epf-calculators.html": {
+  "fn": [
+   "calcEPF"
+  ],
+  "num": [
+   "basicSalary",
+   "currentBalance",
+   "contributionRate",
+   "epfRate",
+   "salaryGrowth",
+   "currentAge",
+   "retirementAge"
+  ]
+ },
+ "fixed-deposit.html": {
+  "fn": [
+   "calcFD"
+  ],
+  "num": [
+   "fdPrincipal",
+   "fdRate",
+   "fdYears",
+   "fdMonths"
+  ]
+ },
+ "gold-calculator.html": {
+  "fn": [
+   "calcGold"
+  ],
+  "num": [
+   "investment",
+   "buyPrice",
+   "currentPrice",
+   "years"
+  ]
+ },
+ "gratuity.html": {
+  "fn": [
+   "calcGratuity"
+  ],
+  "num": [
+   "basicDA",
+   "yearsService"
+  ]
+ },
+ "gst-calculator.html": {
+  "fn": [
+   "calculateGSTPenalty"
+  ],
+  "num": [
+   "taxLiabilityCGST",
+   "taxLiabilitySGST",
+   "taxLiabilityIGST",
+   "taxLiabilityCess"
+  ]
+ },
+ "gst-tax.html": {
+  "fn": [
+   "calculateGST"
+  ],
+  "num": [
+   "amount",
+   "customRate"
+  ]
+ },
+ "home-loan.html": {
+  "fn": [
+   "calcEMI"
+  ],
+  "num": [
+   "loanAmount",
+   "interestRate"
+  ]
+ },
+ "hra.html": {
+  "fn": [
+   "calcHRA"
+  ],
+  "num": [
+   "basicSalary",
+   "hraReceived",
+   "rentPaid"
+  ]
+ },
+ "income-tax.html": {
+  "fn": [
+   "calcTax"
+  ],
+  "num": [
+   "grossSalary",
+   "otherIncome",
+   "housePropertyIncome",
+   "homeLoanInterest",
+   "section80CCD2",
+   "basicSalary",
+   "hraReceived",
+   "rentPaid",
+   "section80C",
+   "npsDeduction",
+   "section80D",
+   "section80E",
+   "section80TTA",
+   "section80TTB"
+  ]
+ },
+ "inflation-calculator.html": {
+  "fn": [
+   "calculateInflation"
+  ],
+  "num": [
+   "currentAmount",
+   "inflationRate",
+   "years"
+  ]
+ },
+ "loan-prepayment.html": {
+  "fn": [
+   "calculatePrepayment"
+  ],
+  "num": [
+   "loanAmount",
+   "interestRate",
+   "tenure",
+   "prepayAmount",
+   "lumpSumAmount"
+  ]
+ },
+ "lumpsum.html": {
+  "fn": [
+   "calcLumpsum"
+  ],
+  "num": [
+   "principal",
+   "rate",
+   "years"
+  ]
+ },
+ "maternity-expense-estimator.html": {
+  "fn": [
+   "calculateMaternityExpense"
+  ],
+  "num": [
+   "prenatal",
+   "postnatal",
+   "insurance"
+  ]
+ },
+ "maternity-leave-salary.html": {
+  "fn": [
+   "calculateMaternityLeave"
+  ],
+  "num": [
+   "monthlyGross",
+   "leaveWeeks",
+   "bonusLost"
+  ]
+ },
+ "mutual-fund-returns.html": {
+  "fn": [
+   "calcMF"
+  ],
+  "num": [
+   "amount",
+   "rate",
+   "years"
+  ]
+ },
+ "nps.html": {
+  "fn": [
+   "calcNPS"
+  ],
+  "num": [
+   "monthlyContribution",
+   "currentAge",
+   "retirementAge",
+   "returnRate",
+   "annuityPercent",
+   "annuityRate"
+  ]
+ },
+ "personal-loan.html": {
+  "fn": [
+   "calcPersonalLoan"
+  ],
+  "num": [
+   "personalLoanAmount",
+   "personalLoanRate",
+   "personalLoanTenure"
+  ]
+ },
+ "ppf.html": {
+  "fn": [
+   "calcPPF"
+  ],
+  "num": [
+   "annualInvestment",
+   "interestRate"
+  ]
+ },
+ "recurring-deposit.html": {
+  "fn": [
+   "calcRD"
+  ],
+  "num": [
+   "rdMonthly",
+   "rdRate",
+   "rdYears",
+   "rdMonths"
+  ]
+ },
+ "retirement.html": {
+  "fn": [
+   "calculateRetirement"
+  ],
+  "num": [
+   "monthlySavings",
+   "returnRate",
+   "inflationRate",
+   "targetExpenses"
+  ]
+ },
+ "salary-calculator.html": {
+  "fn": [
+   "calculateSalary"
+  ],
+  "num": [
+   "ctc",
+   "basicPercent",
+   "bonus",
+   "pt",
+   "tds"
+  ]
+ },
+ "sip.html": {
+  "fn": [
+   "calcSIP"
+  ],
+  "num": [
+   "monthlyInvestment",
+   "returnRate",
+   "tenure"
+  ]
+ },
+ "ssy-calculator.html": {
+  "fn": [
+   "calculateSSY"
+  ],
+  "num": [
+   "yearly",
+   "ssyRate"
+  ]
+ },
+ "stamp-duty.html": {
+  "fn": [
+   "calculateStampDuty"
+  ],
+  "num": [
+   "propertyValue"
+  ]
+ },
+ "step-up-sip.html": {
+  "fn": [
+   "calculateStepUp"
+  ],
+  "num": [
+   "monthly",
+   "stepup",
+   "rate",
+   "years"
+  ]
+ },
+ "swp-calculator.html": {
+  "fn": [
+   "calcSWP"
+  ],
+  "num": [
+   "corpus",
+   "rate",
+   "withdrawal",
+   "years"
+  ]
+ },
+ "tds-calculator.html": {
+  "fn": [
+   "calculateTDS"
+  ],
+  "num": [
+   "amount"
+  ]
+ },
+ "term-insurance.html": {
+  "fn": [
+   "calculateTermInsurance"
+  ],
+  "num": [
+   "currentAge",
+   "annualIncome",
+   "monthlyExpenses",
+   "liabilities",
+   "existingCover",
+   "corpusReturn",
+   "yearsSupport",
+   "inflation"
+  ]
+ }
+}
