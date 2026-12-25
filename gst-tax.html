@@ -54,7 +54,7 @@
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GST Tax Calculator India","description":"Free GST Calculator to add or extract GST at standard rates with CGST/SGST and IGST split for Indian businesses.","url":"https://moneymindtool.com/gst-tax.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-11-22","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GST Tax Calculator India","description":"Free GST Calculator to add or extract GST at standard rates with CGST/SGST and IGST split for Indian businesses.","url":"https://moneymindtool.com/gst-tax.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"GST Tax Calculator","item":"https://moneymindtool.com/gst-tax.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is GST calculated in India?","acceptedAnswer":{"@type":"Answer","text":"Adding: Total = Base × (1 + Rate/100). Extracting: Base = Amount / (1 + Rate/100). GST = Total − Base."}},{"@type":"Question","name":"What are the GST slabs?","acceptedAnswer":{"@type":"Answer","text":"0%, 5%, 18% and 40% since GST 2.0 (22 September 2025), plus 3% on gold and silver and 0.25% on rough diamonds. The earlier 12% and 28% slabs were removed."}},{"@type":"Question","name":"What is the difference between CGST, SGST and IGST?","acceptedAnswer":{"@type":"Answer","text":"Intra-state: CGST + SGST (each half of total GST). Inter-state: full IGST collected by Centre."}},{"@type":"Question","name":"How do I extract GST from an inclusive price?","acceptedAnswer":{"@type":"Answer","text":"Divide by (1 + rate/100). ₹11,800 ÷ 1.18 = ₹10,000 base; GST = ₹1,800."}},{"@type":"Question","name":"Who needs to register for GST?","acceptedAnswer":{"@type":"Answer","text":"Turnover above ₹40L (goods) or ₹20L (services). Inter-state suppliers, e-commerce, casual taxable persons must register regardless."}},{"@type":"Question","name":"Can I claim ITC on GST?","acceptedAnswer":{"@type":"Answer","text":"Yes if you're registered, the supplier filed GSTR-1, and the invoice shows in your GSTR-2B. Some items are blocked under Section 17(5)."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
@@ -230,6 +230,16 @@
                 <li><strong>File GSTR-3B by the 20th</strong> — to avoid late fees (₹50/day, ₹20/day for nil returns) and interest.</li>
                 <li><strong>Watch the inter-state vs intra-state classification</strong> — wrong CGST/SGST/IGST classification triggers reversals and interest.</li>
                 <li><strong>Composition scheme</strong> — if turnover is below ₹1.5 crore (₹50L for services), opt for composition with a flat 1%-6% rate, but no ITC.</li>
+            </ul>
+        </section>
+
+        <section class="mm-card" id="assumptions">
+            <h2>Assumptions and Limits</h2>
+            <ul>
+                <li>You choose the rate. The calculator does not look up the correct rate for your product or service, so confirm it by HSN or SAC code.</li>
+                <li>GST is split equally into CGST and SGST within a state. Supplies between states attract IGST.</li>
+                <li>Compensation cess, input tax credit and the composition scheme are not included.</li>
+                <li>Amounts are shown to the paisa. Invoices are often rounded to the nearest rupee.</li>
             </ul>
         </section>
 

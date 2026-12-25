@@ -61,7 +61,7 @@
         .result-content .row span:last-child { font-weight: 600; color: #fff; opacity: 1; }
     </style>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loan Prepayment Calculator India","description":"Free Loan Prepayment Calculator to calculate how much interest and time you can save by prepaying your home, personal, or car loan.","url":"https://moneymindtool.com/loan-prepayment.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-24","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loan Prepayment Calculator India","description":"Free Loan Prepayment Calculator to calculate how much interest and time you can save by prepaying your home, personal, or car loan.","url":"https://moneymindtool.com/loan-prepayment.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"Loan Prepayment Calculator","item":"https://moneymindtool.com/loan-prepayment.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is loan prepayment?","acceptedAnswer":{"@type":"Answer","text":"Paying more than your scheduled EMI as a lump sum or extra monthly amount. The extra goes to principal, reducing future interest."}},{"@type":"Question","name":"Is home loan prepayment free in India?","acceptedAnswer":{"@type":"Answer","text":"Yes for floating-rate home loans to individuals (RBI rule). Fixed-rate loans may charge 2-3% on the prepaid amount."}},{"@type":"Question","name":"Should I prepay or invest the surplus?","acceptedAnswer":{"@type":"Answer","text":"Compare your post-tax loan rate vs expected investment returns. Home loans at 8.5% with 80C/24(b) often net 5-6% effective — equity SIPs can do better. Personal loans at 14%+ should usually be prepaid first."}},{"@type":"Question","name":"When is the best time to prepay?","acceptedAnswer":{"@type":"Answer","text":"As early as possible in the loan term. The earlier the prepayment, the more interest it saves because the outstanding principal is at its highest."}},{"@type":"Question","name":"Does prepayment reduce EMI or tenure?","acceptedAnswer":{"@type":"Answer","text":"Most lenders default to keeping the EMI the same and reducing tenure. You can request a tenure-unchanged option with lower EMI instead, but tenure reduction usually saves more interest."}},{"@type":"Question","name":"What is the difference between prepayment and foreclosure?","acceptedAnswer":{"@type":"Answer","text":"Prepayment is a partial payment toward principal while the loan continues. Foreclosure means paying off the entire outstanding loan in one shot to close it."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
@@ -202,6 +202,18 @@
                 <li><strong>Prioritize high-rate debt:</strong> Pay off 14% personal loans before 8.5% home loans, despite the home loan's tax benefits.</li>
                 <li><strong>Don't drain your emergency fund:</strong> Keep 6 months of expenses liquid before aggressive prepayment.</li>
                 <li><strong>Compare with investment returns:</strong> If your post-tax loan rate is 6% and a SIP can return 12%, investing may beat prepaying — run the numbers both ways.</li>
+            </ul>
+        </section>
+
+        <section class="mm-card" id="assumptions">
+            <h2>Worked Example</h2>
+            <p>You owe ₹50,00,000 at 8.5% with 20 years left, so the EMI is ₹43,391. Paying ₹5,000 extra every month closes the loan 4 years and 5 months early and saves about <strong>₹13,89,000</strong> in interest.</p>
+            <h3>Assumptions and limits</h3>
+            <ul>
+                <li>The EMI stays the same and prepayment shortens the tenure. If your lender lowers the EMI instead, you save less interest.</li>
+                <li>A lump sum is applied today, and the extra amount is paid every month.</li>
+                <li>The interest rate stays the same for the rest of the loan.</li>
+                <li>Any prepayment charge is not deducted. Check your loan agreement, especially for fixed-rate loans.</li>
             </ul>
         </section>
 
@@ -417,11 +429,11 @@
 
             const resultsCard = document.getElementById('resultsCard');
             document.getElementById('result').innerHTML = `
-                <div class="saved">Total Interest Saved: ₹${Math.round(saved > 0 ? saved : 0).toLocaleString()}</div>
+                <div class="saved">Total Interest Saved: ₹${Math.round(saved > 0 ? saved : 0).toLocaleString("en-IN")}</div>
                 <div class="tenure-reduced">Tenure Reduced By: ${Math.floor(timeSaved/12)} Yrs & ${timeSaved%12} Mos</div>
-                <div class="row"><span>Original EMI</span><span>₹${Math.round(emi).toLocaleString()}</span></div>
-                <div class="row"><span>New Monthly Payment</span><span>₹${Math.round(emi + prepay).toLocaleString()}</span></div>
-                ${lumpSum > 0 ? `<div class="row"><span>One-Time Lump Sum Applied</span><span>₹${Math.round(lumpSum).toLocaleString()}</span></div>` : ''}
+                <div class="row"><span>Original EMI</span><span>₹${Math.round(emi).toLocaleString("en-IN")}</span></div>
+                <div class="row"><span>New Monthly Payment</span><span>₹${Math.round(emi + prepay).toLocaleString("en-IN")}</span></div>
+                ${lumpSum > 0 ? `<div class="row"><span>One-Time Lump Sum Applied</span><span>₹${Math.round(lumpSum).toLocaleString("en-IN")}</span></div>` : ''}
             `;
             resultsCard.classList.remove('hidden');
 

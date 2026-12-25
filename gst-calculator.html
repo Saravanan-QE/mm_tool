@@ -59,7 +59,7 @@
         @media (max-width: 768px) { .chart-container { max-width: 100%; height: 250px; max-height: 250px; } }
     </style>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GST Interest & Late Fee Calculator India FY 2026-27","description":"Calculate GST interest (18% p.a.) and late fees for late GSTR-3B filings for FY 2026-27 in India. Supports turnover-based due dates.","url":"https://moneymindtool.com/gst-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-24","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GST Interest & Late Fee Calculator India FY 2026-27","description":"Calculate GST interest (18% p.a.) and late fees for late GSTR-3B filings for FY 2026-27 in India. Supports turnover-based due dates.","url":"https://moneymindtool.com/gst-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"GST Interest & Late Fee Calculator India FY 2025","item":"https://moneymindtool.com/gst-calculator.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GSTR-3B?","acceptedAnswer":{"@type":"Answer","text":"A monthly self-declared summary return filed by GST-registered taxpayers, summarising outward and inward supplies, ITC, and net tax liability."}},{"@type":"Question","name":"How is GST interest calculated?","acceptedAnswer":{"@type":"Answer","text":"18% per annum on outstanding tax liability for the days of delay, under Section 50 of the CGST Act. Interest applies on net cash liability only (not ITC-adjusted portion)."}},{"@type":"Question","name":"What are the late fees for GSTR-3B?","acceptedAnswer":{"@type":"Answer","text":"₹50/day (₹25 CGST + ₹25 SGST) for regular filings; ₹20/day (₹10+₹10) for Nil filings. Caps depend on turnover."}},{"@type":"Question","name":"What are the GSTR-3B filing due dates?","acceptedAnswer":{"@type":"Answer","text":"Monthly filers: 20th of the next month. Quarterly (QRMP) filers with turnover up to ₹5 crore: 22nd or 24th of the month after the quarter, depending on the state."}},{"@type":"Question","name":"Can late fees be waived?","acceptedAnswer":{"@type":"Answer","text":"Yes — CBIC periodically announces amnesty schemes that waive or reduce late fees for specific periods. Check gst.gov.in."}},{"@type":"Question","name":"Is interest payable on the ITC-adjusted portion?","acceptedAnswer":{"@type":"Answer","text":"No. Interest under Section 50 is payable only on the net cash component of tax liability, not on the ITC-adjusted portion."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
@@ -228,6 +228,18 @@
                 <li>If you missed several months, check CBIC for any active amnesty schemes (waived/reduced fees).</li>
                 <li>File GSTR-1 (outward supplies) before GSTR-3B to keep ITC reconciliation clean.</li>
                 <li>Set up auto-debit through your bank for GST cash ledger top-ups to avoid last-minute issues.</li>
+            </ul>
+        </section>
+
+        <section class="mm-card" id="assumptions">
+            <h2>Worked Example</h2>
+            <p>A business with turnover below ₹1.5 crore files GSTR-3B 15 days late with ₹50,000 of tax due (₹25,000 CGST and ₹25,000 SGST). Interest is 50,000 × 18% × 15 ÷ 365 = ₹369.86. The late fee is ₹50 a day for 15 days, or ₹750. Interest and late fee together come to <strong>₹1,119.86</strong>, on top of the tax.</p>
+            <h3>Assumptions and limits</h3>
+            <ul>
+                <li>Interest is charged on the full tax amount you enter. If you paid part of it through input tax credit, enter only the cash portion, because interest on a late GSTR-3B normally applies to that.</li>
+                <li>Late fees follow the capped daily rates for GSTR-3B. Any amnesty or waiver in force is not applied.</li>
+                <li>The 24% rate for wrongly claimed credit, penalties and annual return fees are not included.</li>
+                <li>Days are counted from the due date to the filing date you enter.</li>
             </ul>
         </section>
 

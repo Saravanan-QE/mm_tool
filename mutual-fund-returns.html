@@ -54,7 +54,7 @@
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mutual Fund Returns Calculator","description":"Calculate SIP & lumpsum mutual fund returns with CAGR and absolute returns for FY 2026-27.","url":"https://moneymindtool.com/mutual-fund-returns.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-07-06","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mutual Fund Returns Calculator","description":"Calculate SIP & lumpsum mutual fund returns with CAGR and absolute returns for FY 2026-27.","url":"https://moneymindtool.com/mutual-fund-returns.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"Mutual Fund Returns Calculator","item":"https://moneymindtool.com/mutual-fund-returns.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is CAGR in mutual funds?","acceptedAnswer":{"@type":"Answer","text":"CAGR (Compound Annual Growth Rate) is the smoothed annual return that would take your initial investment to its final value. CAGR = (FV/PV)^(1/n) − 1."}},{"@type":"Question","name":"How are SIP returns different from lumpsum?","acceptedAnswer":{"@type":"Answer","text":"SIP spreads investment across months, benefiting from rupee-cost averaging. Lumpsum invests it all upfront. SIP reduces timing risk; lumpsum maximises compounding when markets are rising."}},{"@type":"Question","name":"What is a good mutual fund return in India?","acceptedAnswer":{"@type":"Answer","text":"Equity funds: 11-14% CAGR over 10 years is reasonable. Debt: 6-8%. Anything above 18% over a long period is exceptional and usually category-specific (small-cap, sector)."}},{"@type":"Question","name":"How are MF returns taxed?","acceptedAnswer":{"@type":"Answer","text":"Equity LTCG (>1 yr) above ₹1.25L taxed at 12.5%; STCG at 20%. Debt funds taxed at slab rate. ELSS has 3-yr lock-in."}},{"@type":"Question","name":"Should I use absolute return or CAGR?","acceptedAnswer":{"@type":"Answer","text":"Absolute return for <1 year holdings. CAGR for multi-year comparisons across funds."}},{"@type":"Question","name":"Why do my real returns differ from this calculator?","acceptedAnswer":{"@type":"Answer","text":"This is a constant-return projection. Real funds have year-on-year volatility, expense ratios (0.5-2%), and exit loads. Use the output as a directional estimate, not a guarantee."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
@@ -203,6 +203,18 @@
             <p style="font-size:0.82rem; color:var(--text-muted); margin-top:8px;">Indicative ranges based on long-term industry averages. Actual returns vary by fund. Past performance does not guarantee future results.</p>
         </section>
 
+        <section class="mm-card" id="assumptions">
+            <h2>Worked Example</h2>
+            <p>A ₹10,000 monthly SIP at an assumed 12% a year for 10 years grows to about <strong>₹23,23,391</strong> on ₹12,00,000 invested. A one-time ₹1,00,000 at the same rate and period grows to ₹3,10,585.</p>
+            <h3>Assumptions and limits</h3>
+            <ul>
+                <li>Returns are assumed to be the same every month. Real mutual fund returns vary, can be negative and are not guaranteed.</li>
+                <li>SIP results use a monthly rate of annual rate ÷ 12. Lumpsum results compound yearly.</li>
+                <li>SIP instalments are invested at the start of each month.</li>
+                <li>Capital gains tax and exit loads are not deducted. Enter a return after fund expenses.</li>
+            </ul>
+        </section>
+
         <section class="mm-card">
             <h2>Frequently Asked Questions</h2>
             <div class="mm-faq">
@@ -219,7 +231,7 @@
             <h2>Official Sources & References</h2>
             <p>This Mutual Fund Returns Calculator uses formulas, rates, and rules published by these authoritative Indian government and regulatory bodies. Always cross-check with the official source before making financial decisions.</p>
             <ul style="list-style:none;padding-left:0;">
-                <li><a href="https://www.sebi.gov.in/legal/regulations/mutual-funds" target="_blank" rel="noopener" class="mm-source-link">SEBI — Mutual Fund Regulations <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://investor.sebi.gov.in/" target="_blank" rel="noopener" class="mm-source-link">SEBI — Investor Education <span aria-hidden="true">↗</span></a></li>
                 <li><a href="https://www.amfiindia.com/" target="_blank" rel="noopener" class="mm-source-link">AMFI — Fund Directory <span aria-hidden="true">↗</span></a></li>
             </ul>
         </section>

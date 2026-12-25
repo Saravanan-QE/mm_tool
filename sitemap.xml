@@ -4,70 +4,70 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url><loc>https://moneymindtool.com/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.00</priority></url>
   <url><loc>https://moneymindtool.com/all-calculators.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/about.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.60</priority></url>
-  <url><loc>https://moneymindtool.com/income-tax.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/sip.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/step-up-sip.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/home-loan.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/personal-loan.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/educational-loan.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/loan-prepayment.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/fixed-deposit.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/recurring-deposit.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/ppf.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/nps.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/epf-calculators.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/ssy-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/retirement.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/gratuity.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/hra.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/salary-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/gst-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/capital-gains.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/compound-interest.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/lumpsum.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/mutual-fund-returns.html</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/about.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.60</priority></url>
+  <url><loc>https://moneymindtool.com/income-tax.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/sip.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/step-up-sip.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/home-loan.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/personal-loan.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/educational-loan.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/loan-prepayment.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/fixed-deposit.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/recurring-deposit.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/ppf.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/nps.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/epf-calculators.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/ssy-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/retirement.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/gratuity.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/hra.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/salary-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/gst-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/capital-gains.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/compound-interest.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/lumpsum.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/mutual-fund-returns.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
   <url><loc>https://moneymindtool.com/blog.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.70</priority></url>
-  <url><loc>https://moneymindtool.com/car-loan.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/elss-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/inflation-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/gst-tax.html</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/maternity-leave-salary.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/child-education-corpus.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/baby-savings-goal.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/maternity-expense-estimator.html</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/stamp-duty.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/emergency-fund.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/term-insurance.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/tds-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/budget-planner.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/blog/itr-filing-2026.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/sip-strategy-2026.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/retirement-planning-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
-  <url><loc>https://moneymindtool.com/blog/nps-ups-2026.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/best-fixed-deposit-plans-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
-  <url><loc>https://moneymindtool.com/blog/capital-gains-tax-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
-  <url><loc>https://moneymindtool.com/blog/nps-vatsalya-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
-  <url><loc>https://moneymindtool.com/blog/income-tax-updates-2025.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/gratuity-rules-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/hra-exemption-2025.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://moneymindtool.com/car-loan.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/elss-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/inflation-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/gst-tax.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/maternity-leave-salary.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/child-education-corpus.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/baby-savings-goal.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/maternity-expense-estimator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/stamp-duty.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/emergency-fund.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/term-insurance.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/tds-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/budget-planner.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/blog/itr-filing-2026.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/sip-strategy-2026.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/retirement-planning-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://moneymindtool.com/blog/nps-ups-2026.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/best-fixed-deposit-plans-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://moneymindtool.com/blog/capital-gains-tax-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://moneymindtool.com/blog/nps-vatsalya-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://moneymindtool.com/blog/income-tax-updates-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/gratuity-rules-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/hra-exemption-2025.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
   <url><loc>https://moneymindtool.com/blog/gst-changes-2025.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://moneymindtool.com/blog/upi-transaction-charges-bill-2026.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/blog/tax-on-15-lakh-salary-2026.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://moneymindtool.com/blog/home-loan-affordability-guide.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/blog/how-to-compare-home-loan-rates.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://moneymindtool.com/blog/tax-on-15-lakh-salary-2026.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moneymindtool.com/blog/home-loan-affordability-guide.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://moneymindtool.com/blog/how-to-compare-home-loan-rates.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://moneymindtool.com/privacy-policy.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
   <url><loc>https://moneymindtool.com/terms.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
   <url><loc>https://moneymindtool.com/disclaimer.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
   <url><loc>https://moneymindtool.com/contact.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.60</priority></url>
   <url><loc>https://moneymindtool.com/blog/free-calculators-vs-spreadsheets.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://moneymindtool.com/emi-calculator.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://moneymindtool.com/swp-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/cagr-calculator.html</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/gold-calculator.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://moneymindtool.com/changelog.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
+  <url><loc>https://moneymindtool.com/emi-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://moneymindtool.com/swp-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/cagr-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/gold-calculator.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://moneymindtool.com/changelog.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
   <url><loc>https://moneymindtool.com/blog/rbi-repo-rate-hike-2026-emi-impact.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://moneymindtool.com/blog/small-savings-interest-rates-oct-dec-2026.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://moneymindtool.com/blog/small-savings-interest-rates-oct-dec-2026.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://moneymindtool.com/blog/da-hike-63-percent-8th-pay-commission.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://moneymindtool.com/blog/leave-encashment-tax-rules.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://moneymindtool.com/blog/full-and-final-settlement-labour-codes.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
