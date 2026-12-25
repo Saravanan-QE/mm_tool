@@ -76,7 +76,17 @@ document.addEventListener('keydown', e => {
         }
     }
 
-    function run() { insertByline(); linkFooterAbout(); }
+    // Wide tables scroll sideways on phones; let keyboard users scroll them too.
+    function focusableTables() {
+        document.querySelectorAll('.mm-table-wrap, .schedule-wrap, main [style*="overflow-x"]').forEach(function (el, i) {
+            if (el.hasAttribute('tabindex')) return;
+            el.setAttribute('tabindex', '0');
+            el.setAttribute('role', 'region');
+            el.setAttribute('aria-label', 'Scrollable table ' + (i + 1));
+        });
+    }
+
+    function run() { insertByline(); linkFooterAbout(); focusableTables(); }
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', run);
     } else {

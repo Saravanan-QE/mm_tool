@@ -55,9 +55,9 @@
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"EPF Calculator India","description":"Free EPF Calculator to estimate Employee Provident Fund maturity, employer/employee contributions, and Section 80C savings for FY 2026-27 at 8.25% p.a.","url":"https://moneymindtool.com/epf-calculators.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-07-06","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"EPF Calculator India","description":"Free EPF Calculator to estimate Employee Provident Fund maturity, employer/employee contributions, and Section 80C savings for FY 2026-27 at 8.25% p.a.","url":"https://moneymindtool.com/epf-calculators.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-24","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"EPF Calculator","item":"https://moneymindtool.com/epf-calculators.html"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the EPF interest rate?","acceptedAnswer":{"@type":"Answer","text":"8.25% p.a. for FY 2025-26, as notified by EPFO. Reviewed annually by the Central Board of Trustees."}},{"@type":"Question","name":"How much do employee and employer contribute?","acceptedAnswer":{"@type":"Answer","text":"Both contribute 12% of basic + DA. The employer's 12% is split — 8.33% to EPS (max ₹1,250) and the balance to EPF."}},{"@type":"Question","name":"Can I increase my EPF contribution?","acceptedAnswer":{"@type":"Answer","text":"Yes — through Voluntary Provident Fund (VPF), you can contribute up to 100% of basic, earning the same EPF interest rate. Combined contributions above ₹2.5 lakh/year incur tax on the surplus interest."}},{"@type":"Question","name":"When is EPF withdrawal tax-free?","acceptedAnswer":{"@type":"Answer","text":"If you withdraw after 5 years of continuous service, the entire amount is tax-free. Earlier withdrawal is taxable as salary."}},{"@type":"Question","name":"Can I check my EPF balance online?","acceptedAnswer":{"@type":"Answer","text":"Yes. Visit the EPFO Member Passbook portal, the UMANG app, or send a missed call to 9966044425 from your UAN-registered mobile."}},{"@type":"Question","name":"EPF vs PPF — which should I choose?","acceptedAnswer":{"@type":"Answer","text":"EPF is mandatory for salaried employees and yields a higher rate (8.25% vs PPF 7.1%) with employer match. PPF is universal (open to all). Most salaried investors should max out both."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the EPF interest rate?","acceptedAnswer":{"@type":"Answer","text":"8.25% p.a. for FY 2025-26, as notified by EPFO. Reviewed annually by the Central Board of Trustees."}},{"@type":"Question","name":"How much do employee and employer contribute?","acceptedAnswer":{"@type":"Answer","text":"Both contribute 12% of basic + DA. The employer's 12% is split — 8.33% to EPS (max ₹2,083) and the balance to EPF."}},{"@type":"Question","name":"Can I increase my EPF contribution?","acceptedAnswer":{"@type":"Answer","text":"Yes — through Voluntary Provident Fund (VPF), you can contribute up to 100% of basic, earning the same EPF interest rate. Combined contributions above ₹2.5 lakh/year incur tax on the surplus interest."}},{"@type":"Question","name":"When is EPF withdrawal tax-free?","acceptedAnswer":{"@type":"Answer","text":"If you withdraw after 5 years of continuous service, the entire amount is tax-free. Earlier withdrawal is taxable as salary."}},{"@type":"Question","name":"Can I check my EPF balance online?","acceptedAnswer":{"@type":"Answer","text":"Yes. Visit the EPFO Member Passbook portal, the UMANG app, or send a missed call to 9966044425 from your UAN-registered mobile."}},{"@type":"Question","name":"EPF vs PPF — which should I choose?","acceptedAnswer":{"@type":"Answer","text":"EPF is mandatory for salaried employees and yields a higher rate (8.25% vs PPF 7.1%) with employer match. PPF is universal (open to all). Most salaried investors should max out both."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -160,15 +160,8 @@
                 </div>
                 <div class="mm-field">
                     <label for="tenure">Remaining Tenure (Years)</label>
-                    <select id="tenure" class="mm-select">
-                        <option value="5">5</option>
-                        <option value="10" selected>10</option>
-                        <option value="15">15</option>
-                        <option value="20">20</option>
-                        <option value="25">25</option>
-                        <option value="30">30</option>
-                        <option value="35">35</option>
-                    </select>
+                    <input type="number" id="tenure" value="30" readonly class="mm-input">
+                    <div class="hint">Calculated from your current and retirement age.</div>
                 </div>
                 <div class="mm-field">
                     <label for="currentAge">Current Age</label>
@@ -218,7 +211,7 @@
         <section class="mm-card">
             <h2>What is EPF?</h2>
             <p>The <strong>Employee Provident Fund (EPF)</strong> is a compulsory retirement-savings scheme run by the <strong>Employees' Provident Fund Organisation (EPFO)</strong> under the Ministry of Labour. It applies to all establishments with 20 or more employees and forms the cornerstone of formal-sector retirement security in India.</p>
-            <p>Both the employee and the employer contribute <strong>12% of basic salary + DA</strong> every month. The employee's full 12% goes to EPF, while the employer's 12% is split between EPF and the Employees' Pension Scheme (EPS, capped at ₹1,250/month). The accumulated balance earns the EPFO-declared interest, currently <strong>8.25% p.a.</strong> for FY 2025-26 — among the highest guaranteed debt returns available in India.</p>
+            <p>Both the employee and the employer contribute <strong>12% of basic salary + DA</strong> every month. The employee's full 12% goes to EPF, while the employer's 12% is split between EPF and the Employees' Pension Scheme (EPS, capped at ₹2,083/month). The accumulated balance earns the EPFO-declared interest, currently <strong>8.25% p.a.</strong> for FY 2025-26 — among the highest guaranteed debt returns available in India.</p>
             <p>EPF enjoys triple tax-exemption (EEE): contributions qualify for 80C, interest is tax-free, and the maturity amount is exempt if withdrawn after five years of continuous service.</p>
         </section>
 
@@ -228,7 +221,7 @@
                 <li><strong>Employee Contribution:</strong> 12% of basic + DA, fully credited to EPF.</li>
                 <li><strong>Employer Contribution:</strong> 12% of basic + DA, split as follows:
                     <ul>
-                        <li><strong>8.33%</strong> to EPS (Pension), capped at ₹1,250/month on basic up to ₹15,000.</li>
+                        <li><strong>8.33%</strong> to EPS (Pension), capped at ₹2,083/month on basic up to ₹25,000 (₹1,250 on ₹15,000 before 17 September 2026).</li>
                         <li><strong>3.67%</strong> (and any excess above the EPS cap) to EPF.</li>
                     </ul>
                 </li>
@@ -251,14 +244,14 @@
             <h2>How the Calculation Works</h2>
             <p>The calculator simulates month-by-month accrual: interest accrues each month on the running balance at 8.25% &divide; 12, and both employee and employer contributions are added. Following EPFO practice, the accrued interest is <strong>credited once at the end of each year</strong> rather than compounding within the year. Salary growth is applied at the start of each new year.</p>
             <p><strong>Formula:</strong> B<sub>m</sub> = B<sub>m−1</sub> × (1 + r/12) + C, where C is the combined employee + employer EPF contribution and r is the annual EPF rate.</p>
-            <p><strong>Worked example:</strong> Basic salary ₹25,000, contribution 12%, salary growth 5%/year over 10 years gives an approximate corpus of <strong>₹11 lakh</strong>, of which ~₹4.5 lakh comes from interest.</p>
+            <p><strong>Worked example:</strong> Basic salary ₹25,000, contribution 12%, salary growth 5%/year over 10 years gives an approximate corpus of <strong>₹9.5 lakh</strong>, of which ~₹3 lakh comes from interest.</p>
         </section>
 
         <section class="mm-card">
             <h2>Frequently Asked Questions</h2>
             <div class="mm-faq">
                 <details><summary>What is the EPF interest rate?</summary><div>8.25% p.a. for FY 2025-26, as notified by EPFO. Reviewed annually by the Central Board of Trustees.</div></details>
-                <details><summary>How much do employee and employer contribute?</summary><div>Both contribute 12% of basic + DA. The employer's 12% is split — 8.33% to EPS (max ₹1,250) and the balance to EPF.</div></details>
+                <details><summary>How much do employee and employer contribute?</summary><div>Both contribute 12% of basic + DA. The employer's 12% is split — 8.33% to EPS (max ₹2,083) and the balance to EPF.</div></details>
                 <details><summary>Can I increase my EPF contribution?</summary><div>Yes — through Voluntary Provident Fund (VPF), you can contribute up to 100% of basic, earning the same EPF interest rate. Combined contributions above ₹2.5 lakh/year incur tax on the surplus interest.</div></details>
                 <details><summary>When is EPF withdrawal tax-free?</summary><div>If you withdraw after 5 years of continuous service, the entire amount is tax-free. Earlier withdrawal is taxable as salary.</div></details>
                 <details><summary>Can I check my EPF balance online?</summary><div>Yes. Visit the EPFO Member Passbook portal, the UMANG app, or send a missed call to 9966044425 from your UAN-registered mobile.</div></details>
@@ -302,7 +295,7 @@
             <h2>Related Guides</h2>
             <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 12px;">Go deeper with our explainers on the rules, rates and deadlines behind this calculator — updated for FY 2026-27 and AY 2027-28.</p>
             <div class="mm-related-grid">
-                <a href="blog/gratuity-rules-2025.html" title="Gratuity rules for FY 2026-27: the 15/26 formula with worked examples, ₹25 lakh tax-free limit, 1-year rule fo">Gratuity Rules 2026: Formula, ₹25L Tax-Free Limit &amp; Labour Codes</a>
+                <a href="blog/gratuity-rules-2025.html" title="Gratuity rules for FY 2026-27: the 15/26 formula with worked examples, ₹20 lakh tax-free limit, 1-year rule fo">Gratuity Rules 2026: Formula, ₹20L Tax-Free Limit &amp; Labour Codes</a>
                 <a href="blog/retirement-planning-2025.html" title="Plan retirement for FY 2026-27: estimate your corpus, choose EPF, NPS, PPF and SIPs, and add Atal Pension Yoja">Retirement Planning in India: Corpus, Investments &amp; Safety Net</a>
             </div>
             <a href="blog.html" class="primary" style="display: inline-block; margin-top: 12px;">Read All Guides &rarr;</a>
@@ -587,7 +580,7 @@
 
                         // Employer Contribution to EPF (12% total - EPS cap)
                         // EPS is capped at 1250/month (8.33% of 15000)
-                        const monthlyEpsContribution = Math.min(1250, Math.round(currentSalary * 0.0833));
+                        const monthlyEpsContribution = Math.min(2083, Math.round(currentSalary * 0.0833));
                         // The remaining employer share goes to EPF
                         const monthlyEmployerPfContribution = Math.round((currentSalary * employerRate) - monthlyEpsContribution);
 
@@ -652,7 +645,7 @@
                     let { schedule, totalEmployeeContribution, totalEmployerContribution, totalInterest, maturityAmount } = generateBreakdownSchedule(initialSalary, contributionRate, tenure, initialBalance, salaryGrowthRate, interestRate);
 
                     let result = `
-                        <strong style="color: #2A3EB1;">EPF Maturity Details:</strong><br>
+                        <strong style="color: var(--emerald);">EPF Maturity Details:</strong><br>
                         Employee Contribution: ₹${formatIndianNumber(totalEmployeeContribution)}<br>
                         Employer Contribution: ₹${formatIndianNumber(totalEmployerContribution)}<br>
                         Interest Earned: <strong class="text-green-600">₹${formatIndianNumber(totalInterest)}</strong><br>
