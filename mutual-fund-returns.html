@@ -56,7 +56,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mutual Fund Returns Calculator","description":"Calculate SIP & lumpsum mutual fund returns with CAGR and absolute returns for FY 2026-27.","url":"https://moneymindtool.com/mutual-fund-returns.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mutual Fund Returns Calculator","description":"Calculate SIP & lumpsum mutual fund returns with CAGR and absolute returns for FY 2026-27.","url":"https://moneymindtool.com/mutual-fund-returns.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-27","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"Mutual Fund Returns Calculator","item":"https://moneymindtool.com/mutual-fund-returns.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is CAGR in mutual funds?","acceptedAnswer":{"@type":"Answer","text":"CAGR (Compound Annual Growth Rate) is the smoothed annual return that would take your initial investment to its final value. CAGR = (FV/PV)^(1/n) − 1."}},{"@type":"Question","name":"How are SIP returns different from lumpsum?","acceptedAnswer":{"@type":"Answer","text":"SIP spreads investment across months, benefiting from rupee-cost averaging. Lumpsum invests it all upfront. SIP reduces timing risk; lumpsum maximises compounding when markets are rising."}},{"@type":"Question","name":"What is a good mutual fund return in India?","acceptedAnswer":{"@type":"Answer","text":"Equity funds: 11-14% CAGR over 10 years is reasonable. Debt: 6-8%. Anything above 18% over a long period is exceptional and usually category-specific (small-cap, sector)."}},{"@type":"Question","name":"How are MF returns taxed?","acceptedAnswer":{"@type":"Answer","text":"Equity LTCG (>1 yr) above ₹1.25L taxed at 12.5%; STCG at 20%. Debt funds taxed at slab rate. ELSS has 3-yr lock-in."}},{"@type":"Question","name":"Should I use absolute return or CAGR?","acceptedAnswer":{"@type":"Answer","text":"Absolute return for <1 year holdings. CAGR for multi-year comparisons across funds."}},{"@type":"Question","name":"Why do my real returns differ from this calculator?","acceptedAnswer":{"@type":"Answer","text":"This is a constant-return projection. Real funds have year-on-year volatility, expense ratios (0.5-2%), and exit loads. Use the output as a directional estimate, not a guarantee."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
@@ -175,7 +175,7 @@
                 <li><strong>CAGR</strong> (Compound Annual Growth Rate) = (FV/PV)<sup>1/n</sup> − 1. Best for multi-year horizons.</li>
                 <li><strong>XIRR</strong> — for irregular cash flows like SIP top-ups or partial redemptions.</li>
             </ul>
-            <p>This calculator returns the maturity value, absolute return, and CAGR for both <em>SIP</em> and <em>Lumpsum</em> modes.</p>
+            <p>This calculator shows the maturity value and absolute return for both modes. The yearly return is shown as XIRR for <em>SIP</em> and CAGR for <em>Lumpsum</em>.</p>
         </section>
 
         <section class="mm-card">
@@ -215,6 +215,38 @@
                 <li>SIP instalments are invested at the start of each month.</li>
                 <li>Capital gains tax and exit loads are not deducted. Enter a return after fund expenses.</li>
             </ul>
+        </section>
+
+        <section class="mm-card mm-prose">
+            <h2>Reading Your Own Fund Statement</h2>
+            <h3>One-time investment: absolute return or CAGR?</h3>
+            <p>₹1,00,000 that becomes ₹1,50,000 has an absolute return of 50%. That sounds large, but if it took 4 years the CAGR is about <strong>10.7%</strong> a year. Always compare funds on the yearly figure, over the same period.</p>
+            <h3>SIP: why CAGR gives the wrong answer</h3>
+            <p>Say you invested ₹10,000 a month for 5 years. You put in ₹6,00,000 and the fund is now worth ₹8,00,000.</p>
+            <div class="mm-table-wrap">
+                <table class="mm-table mm-table-tight">
+                    <thead><tr><th>Method</th><th class="num">Result</th><th>What it assumes</th></tr></thead>
+                    <tbody>
+                        <tr><td>Absolute return</td><td class="num">33.3%</td><td>Ignores time completely</td></tr>
+                        <tr><td>CAGR on the total</td><td class="num">5.9%</td><td>All ₹6,00,000 was invested on day one</td></tr>
+                        <tr><td>XIRR</td><td class="num">11.4%</td><td>Each instalment is counted from its own date</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>XIRR is the fair measure here, because the last instalment was invested for only one month. If a statement shows a low CAGR on your SIP, check whether it should be showing XIRR.</p>
+            <h3>What a 1% difference in yearly return costs</h3>
+            <p>A ₹10,000 monthly SIP for 20 years puts in ₹24,00,000. If fund expenses or a weaker fund reduce the yearly return by 1 percentage point, the result changes like this:</p>
+            <div class="mm-table-wrap">
+                <table class="mm-table mm-table-tight">
+                    <thead><tr><th>Yearly return</th><th class="num">Final value</th><th class="num">Less than at 12%</th></tr></thead>
+                    <tbody>
+                        <tr><td>12%</td><td class="num">₹99,91,479</td><td class="num">—</td></tr>
+                        <tr><td>11.5%</td><td class="num">₹93,39,666</td><td class="num">₹6,51,813</td></tr>
+                        <tr><td>11%</td><td class="num">₹87,35,731</td><td class="num">₹12,55,749</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>This is why it helps to compare the expense ratio of a fund’s direct and regular plans before you invest.</p>
         </section>
 
         <section class="mm-card">
