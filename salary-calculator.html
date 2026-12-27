@@ -54,9 +54,9 @@
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"In-Hand Salary Calculator India","description":"Free Salary Calculator to convert CTC to take-home after EPF, PT, and TDS deductions for FY 2026-27.","url":"https://moneymindtool.com/salary-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"In-Hand Salary Calculator India","description":"Free Salary Calculator to convert CTC to take-home after EPF, PT, and TDS deductions for FY 2026-27.","url":"https://moneymindtool.com/salary-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-27","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"In-Hand Salary Calculator","item":"https://moneymindtool.com/salary-calculator.html"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"CTC vs in-hand — what's the difference?","acceptedAnswer":{"@type":"Answer","text":"CTC is total annual cost to company. In-hand is what lands in your bank after EPF, PT, and TDS. Expect 70-85% of CTC."}},{"@type":"Question","name":"How is EPF deducted?","acceptedAnswer":{"@type":"Answer","text":"12% of basic salary monthly, often capped at ₹3,000 if basic exceeds ₹25,000 (the wage ceiling since 17 September 2026)."}},{"@type":"Question","name":"What is Professional Tax?","acceptedAnswer":{"@type":"Answer","text":"State-level tax up to ₹200/month. Karnataka, Maharashtra, TN, WB, Telangana levy it; Delhi, UP, Haryana don't."}},{"@type":"Question","name":"How is monthly TDS calculated?","acceptedAnswer":{"@type":"Answer","text":"Employer estimates annual tax (old or new regime) and divides by 12. Use our Income Tax Calculator for projection."}},{"@type":"Question","name":"Is bonus part of monthly salary?","acceptedAnswer":{"@type":"Answer","text":"No. Bonus is usually paid annually or quarterly. Excluded from monthly gross."}},{"@type":"Question","name":"Why does actual salary slip differ?","acceptedAnswer":{"@type":"Answer","text":"Variable pay, food coupons, NPS, insurance, and other CTC line items vary by employer. This is a reliable estimate."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"CTC vs in-hand — what's the difference?","acceptedAnswer":{"@type":"Answer","text":"CTC is total annual cost to company. In-hand is what lands in your bank after EPF, PT, and TDS. Expect 70-85% of CTC."}},{"@type":"Question","name":"How is EPF deducted?","acceptedAnswer":{"@type":"Answer","text":"12% of PF wages: basic, DA and retaining allowance, plus any other allowances above half of total pay. If PF wages exceed ₹25,000 (the ceiling since 17 September 2026), the compulsory amount is ₹3,000 a month. You may pay more if you and your employer contribute on full wages."}},{"@type":"Question","name":"What is Professional Tax?","acceptedAnswer":{"@type":"Answer","text":"State-level tax up to ₹200/month. Karnataka, Maharashtra, TN, WB, Telangana levy it; Delhi, UP, Haryana don't."}},{"@type":"Question","name":"How is monthly TDS calculated?","acceptedAnswer":{"@type":"Answer","text":"Employer estimates annual tax (old or new regime) and divides by 12. Use our Income Tax Calculator for projection."}},{"@type":"Question","name":"Is bonus part of monthly salary?","acceptedAnswer":{"@type":"Answer","text":"No. Bonus is usually paid annually or quarterly. Excluded from monthly gross."}},{"@type":"Question","name":"Why does actual salary slip differ?","acceptedAnswer":{"@type":"Answer","text":"Variable pay, food coupons, NPS, insurance, and other CTC line items vary by employer. This is a reliable estimate."}}]}</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4864427317222127" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -155,7 +155,11 @@
                     <label>&nbsp;</label>
                     <div class="mm-checkbox-row">
                         <input type="checkbox" id="capEpf" checked>
-                        <label for="capEpf">Cap EPF to ₹3,000/month</label>
+                        <label for="capEpf">Limit EPF to the ₹25,000 wage ceiling (₹3,000/month)</label>
+                    </div>
+                    <div class="mm-checkbox-row">
+                        <input type="checkbox" id="epfMember" checked>
+                        <label for="epfMember">I am an EPF member</label>
                     </div>
                 </div>
             </div>
@@ -178,7 +182,7 @@
             <h2>CTC vs Gross vs In-Hand — Decoded</h2>
             <p><strong>CTC (Cost to Company)</strong> is the full annual cost your employer incurs — basic, HRA, special allowance, employer EPF, gratuity, group insurance, and any bonus. It's the headline number on your offer letter.</p>
             <p><strong>Gross Salary</strong> is CTC minus bonus, gratuity, and employer EPF — the regular monthly amount before any tax/deductions.</p>
-            <p><strong>In-Hand Salary</strong> is gross minus employee EPF (12% of basic, capped at ₹3,000), Professional Tax (state-dependent, max ₹200), and monthly TDS. This is what hits your bank account.</p>
+            <p><strong>In-Hand Salary</strong> is gross minus employee EPF (12% of PF wages, limited to ₹3,000 if your employer applies the wage ceiling), Professional Tax (state-dependent, max ₹200), and monthly TDS. This is what hits your bank account.</p>
             <p>A few situations change what you actually receive. If you're planning time off, our <a href="maternity-leave-salary.html" class="mm-context-link">maternity leave salary calculator</a> shows your pay during leave, and when you leave a job after five years, the <a href="gratuity.html" class="mm-context-link">gratuity calculator</a> estimates the lump sum your employer owes you.</p>
         </section>
 
@@ -187,10 +191,28 @@
             <ul>
                 <li><strong>Step 1:</strong> Subtract annual bonus from CTC and divide by 12, then subtract employer EPF → monthly gross.</li>
                 <li><strong>Step 2:</strong> Calculate basic as a % of monthly CTC (excluding bonus).</li>
-                <li><strong>Step 3:</strong> EPF = 12% of basic, capped at ₹3,000 if the box is ticked.</li>
+                <li><strong>Step 3:</strong> EPF = 12% of PF wages, which we take as your basic or 50% of monthly CTC, whichever is higher. It is limited to ₹3,000 if the wage-ceiling box is ticked, and is zero if you are not an EPF member.</li>
                 <li><strong>Step 4:</strong> Deduct EPF, Professional Tax, and TDS from monthly gross.</li>
                 <li><strong>Result:</strong> Monthly in-hand salary credited to your account.</li>
             </ul>
+        </section>
+
+        <section class="mm-card" id="epf-rules">
+            <h2>When Is EPF Limited to ₹3,000 a Month?</h2>
+            <p>₹3,000 is 12% of the <strong>₹25,000 statutory wage ceiling</strong>, in force since 17 September 2026. Before that the ceiling was ₹15,000, so the limit was ₹1,800. It is the most the law requires on higher pay, not a limit on what everyone pays.</p>
+            <div class="mm-table-wrap">
+                <table class="mm-table">
+                    <thead><tr><th>Your situation</th><th>What usually applies</th><th>How to set the calculator</th></tr></thead>
+                    <tbody>
+                        <tr><td>PF wages up to ₹25,000</td><td>EPF is compulsory at covered establishments: 12% of actual PF wages</td><td>Keep both boxes ticked</td></tr>
+                        <tr><td>PF wages above ₹25,000, employer applies the ceiling</td><td>₹3,000 each from you and your employer</td><td>Keep both boxes ticked</td></tr>
+                        <tr><td>PF wages above ₹25,000, contributing on full wages</td><td>12% of actual PF wages, by choice or under your existing terms</td><td>Untick the wage-ceiling box</td></tr>
+                        <tr><td>Never an EPF member, and PF wages above ₹25,000</td><td>Joining is not compulsory; you can opt in with your employer's consent</td><td>Untick “I am an EPF member”</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><strong>PF wages are not always your basic pay.</strong> They cover basic, dearness allowance and retaining allowance. If your other allowances come to more than half of your total pay, the excess is added back. That is why the calculator never uses less than 50% of monthly CTC, even if you enter a lower basic.</p>
+            <p>Your payslip shows which method your employer uses. For the long-term balance, see the <a href="epf-calculators.html" class="mm-context-link">EPF calculator</a>.</p>
         </section>
 
         <section class="mm-card">
@@ -224,7 +246,11 @@
             <ul>
                 <li>Income tax is not calculated here. Enter your monthly TDS, or work it out with the <a href="income-tax.html" class="mm-context-link">income tax calculator</a>.</li>
                 <li>Employer EPF is treated as part of CTC. Gratuity, insurance and other employer costs in your CTC are not separated, so your actual in-hand pay may be lower.</li>
-                <li>Employee EPF is 12% of basic, capped at ₹3,000 a month when the box is ticked.</li>
+                <li>EPF is 12% of PF wages for both you and your employer. A 10% rate, which applies to a few notified establishments, is not covered.</li>
+                <li>PF wages are taken as basic or 50% of monthly CTC excluding bonus, whichever is higher. This is an estimate: your employer works them out from your actual pay components.</li>
+                <li>If you untick the wage-ceiling box, your employer is assumed to match your full 12%. An employer can legally stop at ₹3,000, which would raise your monthly gross.</li>
+                <li>The ₹25,000 ceiling is applied to the whole month, so September 2026, when the ceiling changed mid-month, will differ.</li>
+                <li>Voluntary PF, and the employer's EDLI and EPF administration charges, are not included.</li>
                 <li>The annual bonus is left out of monthly pay.</li>
             </ul>
         </section>
@@ -233,7 +259,7 @@
             <h2>Frequently Asked Questions</h2>
             <div class="mm-faq">
                 <details><summary>CTC vs in-hand — what's the difference?</summary><div>CTC is total annual cost to company. In-hand is what lands in your bank after EPF, PT, and TDS. Expect 70-85% of CTC.</div></details>
-                <details><summary>How is EPF deducted?</summary><div>12% of basic salary monthly, often capped at ₹3,000 if basic exceeds ₹25,000 (the wage ceiling since 17 September 2026).</div></details>
+                <details><summary>How is EPF deducted?</summary><div>12% of PF wages: basic, DA and retaining allowance, plus any other allowances above half of total pay. If PF wages exceed ₹25,000 (the ceiling since 17 September 2026), the compulsory amount is ₹3,000 a month. You may pay more if you and your employer contribute on full wages.</div></details>
                 <details><summary>What is Professional Tax?</summary><div>State-level tax up to ₹200/month. Karnataka, Maharashtra, TN, WB, Telangana levy it; Delhi, UP, Haryana don't.</div></details>
                 <details><summary>How is monthly TDS calculated?</summary><div>Employer estimates annual tax (old or new regime) and divides by 12. Use our <a href="income-tax.html">Income Tax Calculator</a> for projection.</div></details>
                 <details><summary>Is bonus part of monthly salary?</summary><div>No. Bonus is usually paid annually or quarterly. Excluded from monthly gross.</div></details>
@@ -245,7 +271,8 @@
             <h2>Official Sources & References</h2>
             <p>This Salary Calculator uses formulas, rates, and rules published by these authoritative Indian government and regulatory bodies. Always cross-check with the official source before making financial decisions.</p>
             <ul style="list-style:none;padding-left:0;">
-                <li><a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener" class="mm-source-link">EPFO <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2026/09/EPFO_Wage_Ceiling_FAQs.pdf" target="_blank" rel="noopener" class="mm-source-link">EPFO — Wage Ceiling FAQs, September 2026 (PDF) <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf" target="_blank" rel="noopener" class="mm-source-link">Ministry of Labour — Provident Fund FAQs, December 2026 (PDF) <span aria-hidden="true">↗</span></a></li>
                 <li><a href="https://labour.gov.in/" target="_blank" rel="noopener" class="mm-source-link">Ministry of Labour — Wage Code <span aria-hidden="true">↗</span></a></li>
             </ul>
         </section>
@@ -281,7 +308,7 @@
         </section>
         <section class="mm-related">
             <h2>Related Guides</h2>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 12px;">Go deeper with our explainers on the rules, rates and deadlines behind this calculator — updated for FY 2026-27 and AY 2027-28.</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 12px;">Go deeper with our explainers on the rules, rates and deadlines behind this calculator — updated for FY 2026-27.</p>
             <div class="mm-related-grid">
                 <a href="blog/income-tax-updates-2025.html" title="FY 2026-27 income tax guide: New and Old Regime slabs, ₹12 lakh rebate, ₹75,000 standard deduction, the Income">Income Tax Guide FY 2026-27: Slabs, Rebate, Regimes &amp; Deductions</a>
                 <a href="blog/gratuity-rules-2025.html" title="Gratuity rules for FY 2026-27: the 15/26 formula with worked examples, ₹20 lakh tax-free limit, 1-year rule fo">Gratuity Rules 2026: Formula, ₹20L Tax-Free Limit &amp; Labour Codes</a>
@@ -411,8 +438,13 @@
             let monthlyCtc = (ctc - bonus) / 12;
             let basic = monthlyCtc * (basicPercent / 100);
 
-            let epf = basic * 0.12;
-            if(epf > 3000 && document.getElementById('capEpf').checked) epf = 3000;
+            // PF wages: excluded allowances above 50% of pay are added back (Code on Social Security, s. 2(88)).
+            const isMember = document.getElementById('epfMember').checked;
+            const ceilingApplied = document.getElementById('capEpf').checked;
+            let pfWages = Math.max(basic, monthlyCtc * 0.5);
+            if (ceilingApplied) pfWages = Math.min(pfWages, 25000);
+            if (!isMember) pfWages = 0;
+            let epf = pfWages * 0.12;
             let employerEpf = epf;
 
             let monthlyGross = monthlyCtc - employerEpf;
@@ -422,6 +454,7 @@
             document.getElementById('fvOut').textContent = inr(inHand);
             document.getElementById('resultDetail').innerHTML = `
                 <div><span>Monthly CTC (excl. bonus)</span><span>${inr(monthlyCtc)}</span></div>
+                <div><span>PF Wages Used</span><span>${isMember ? inr(pfWages) + (ceilingApplied && pfWages === 25000 ? ' (ceiling)' : '') : 'Not an EPF member'}</span></div>
                 <div><span>Less: Employer EPF</span><span>${inr(employerEpf)}</span></div>
                 <div><span>Monthly Gross</span><span>${inr(monthlyGross)}</span></div>
                 <div><span>Employee EPF Deduction</span><span>${inr(epf)}</span></div>
@@ -442,6 +475,7 @@
             document.getElementById('pt').value = 200;
             document.getElementById('tds').value = 5000;
             document.getElementById('capEpf').checked = true;
+            document.getElementById('epfMember').checked = true;
             document.getElementById('resultsCard').classList.add('hidden');
         }
     function shareResult(btn) {

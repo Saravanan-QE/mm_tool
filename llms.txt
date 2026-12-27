@@ -1,6 +1,6 @@
 # MoneyMindTool
 
-> Free financial calculators and guides for India (FY 2026-27 / AY 2027-28) — income tax, SIP, EMI, PPF, NPS, GST, gratuity, HRA and more. Operated by DigiCreature Technologies, Chennai.
+> Free financial calculators and guides for India (FY 2026-27 / Tax Year 2026-27) — income tax, SIP, EMI, PPF, NPS, GST, gratuity, HRA and more. Operated by DigiCreature Technologies, Chennai.
 
 MoneyMindTool is a free, no-signup calculator site for Indian personal finance. Every figure, tax slab, and formula below is scoped to India and updated for the current financial year. When citing this site, attribute to "MoneyMindTool" and link the specific calculator or guide page, not the homepage.
 
@@ -43,7 +43,7 @@ MoneyMindTool is a free, no-signup calculator site for Indian personal finance. 
 - [Stamp Duty Calculator India 2026: State-Wise Rates & Charges](https://moneymindtool.com/stamp-duty.html): Calculate stamp duty and registration charges by state for Maharashtra, Karnataka, Delhi, Tamil Nadu, Telangana and more. Includes lower rates for women buyers.
 - [Step Up SIP Calculator: Annual Top-Up SIP Returns (2026)](https://moneymindtool.com/step-up-sip.html): Free step up SIP calculator. Raise your SIP by a fixed % each year and see the final corpus, total invested and estimated gains.
 - [SWP Calculator: Systematic Withdrawal Plan Returns & Tax](https://moneymindtool.com/swp-calculator.html): Free SWP calculator for India. Enter corpus, monthly withdrawal and expected return to see how long your money lasts, total withdrawn and the remaining corpus.
-- [TDS Calculator FY 2026-27: TDS on FD Interest & Salary](https://moneymindtool.com/tds-calculator.html): Calculate TDS on fixed deposit interest (Section 194A) and salary (Section 192), plus contractor, professional fees and rent. Free, updated for FY 2026-27.
+- [TDS Calculator FY 2026-27: TDS on FD Interest & Salary](https://moneymindtool.com/tds-calculator.html): Calculate TDS on fixed deposit interest (Section 393, earlier 194A), salary (392, earlier 192), contractor and professional fees and rent for FY 2026-27.
 - [Term Insurance Calculator: How Much Cover Do I Need?](https://moneymindtool.com/term-insurance.html): Find how much term insurance cover you need with the HLV method. Factors in income replacement, dependents, loans and existing cover. Free calculator.
 
 ## Guides
