@@ -1,3 +1,13 @@
+/* Arial sized to match Inter, so text does not jump when the web font arrives. */
+@font-face {
+    font-family: 'Inter Fallback';
+    src: local('Arial');
+    size-adjust: 107.06%;
+    ascent-override: 90.49%;
+    descent-override: 22.56%;
+    line-gap-override: 0%;
+}
+
 /* MoneyMindTool — Modern Fintech Theme (Navy + Emerald) */
 /* Inter is loaded via a <link rel="stylesheet"> in each page's <head>, not @import,
    so the browser can fetch it in parallel with this file instead of after it. */
@@ -31,7 +41,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
   background: var(--bg);
   min-height: 100vh;
   color: var(--text);

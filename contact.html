@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact MoneyMindTool for calculator feedback, corrections, bug reports and support. We review every report against the official source.">
     <meta name="robots" content="index, follow">
@@ -50,7 +51,8 @@
     <meta name="twitter:description" content="Contact MoneyMindTool for calculator feedback, corrections, bug reports and support. We review every report against the official source.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Us","description":"Contact MoneyMindTool and DigiCreature Technologies.","url":"https://moneymindtool.com/contact.html","dateModified":"2026-12-24","inLanguage":"en-IN","publisher":{"@type":"Organization","name":"MoneyMindTool","email":"supportmoneymindtool@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"}}}</script>
@@ -78,9 +80,9 @@
 
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -100,7 +102,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <span class="current">Contact Us</span>
     </nav>
 
@@ -123,6 +125,7 @@
             <div class="mm-contact-form">
                 <h2 style="text-align:center;margin-bottom:1.5rem">Send us a message</h2>
                 <form id="contactForm" onsubmit="return handleContactSubmit(event)">
+                    <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
                     <label for="cfName">Your name *</label>
                     <input type="text" id="cfName" name="name" required placeholder="Full name">
 
@@ -148,7 +151,7 @@
                     <textarea id="cfMessage" name="message" required placeholder="Tell us what's on your mind..."></textarea>
 
                     <button type="submit" id="cfSubmitBtn">Send Message</button>
-                    <p id="cfStatus" style="text-align:center;margin-top:1rem;font-weight:600;display:none"></p>
+                    <p id="cfStatus" role="status" style="text-align:center;margin-top:1rem;font-weight:600;display:none"></p>
                 </form>
             </div>
         </section>
@@ -200,8 +203,6 @@
     </footer>
 
     <script>
-    var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyUP784zh1p-F8PgsunZvzGX5hiLTyJlHflbDfrOREp586GtLTkpU1sAFIT030yrrjQ/exec';
-
     function handleContactSubmit(e) {
         e.preventDefault();
         var btn = document.getElementById('cfSubmitBtn');
@@ -212,6 +213,14 @@
         var company = document.getElementById('cfCompany').value.trim();
         var subject = document.getElementById('cfSubject').value;
         var message = document.getElementById('cfMessage').value.trim();
+
+        if (!name || !message) {
+            status.textContent = 'Please enter your name and a message.';
+            status.style.color = '#ef4444';
+            status.style.display = 'block';
+            return false;
+        }
+        if (document.querySelector('#contactForm [name=website]').value) return false; // filled only by bots
 
         btn.disabled = true;
         btn.textContent = 'Sending...';
@@ -226,12 +235,7 @@
             source: 'MM-tool - Website Contact Form'
         };
 
-        fetch(APPS_SCRIPT_URL, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        })
+        sendForm(payload)
         .then(function() {
             status.textContent = 'Message sent successfully! We will get back to you within 24-48 hours.';
             status.style.color = 'var(--emerald-3)';
@@ -242,7 +246,7 @@
             }
         })
         .catch(function() {
-            status.textContent = 'Something went wrong. Please email us at supportmoneymindtool@gmail.com';
+            status.textContent = 'We could not confirm that your message was sent. Please email us at supportmoneymindtool@gmail.com';
             status.style.color = '#ef4444';
             status.style.display = 'block';
         })

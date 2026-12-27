@@ -9,8 +9,17 @@
  *   4. Who has access = "Anyone"
  *   5. Click "Deploy" and authorize
  *   6. Copy the Web app URL
- *   7. Paste it into contact.html as the APPS_SCRIPT_URL value
+ *   7. Paste it into sendForm() in modals.js
+ *
+ * To update the script later, use Deploy > Manage deployments > Edit > New
+ * version, so the web app URL stays the same.
  */
+
+// Limits length, and stops text such as =IMPORTXML(...) running as a formula.
+function clean(value, max) {
+  var text = String(value || '').slice(0, max);
+  return /^[=+\-@\t\r]/.test(text) ? "'" + text : text;
+}
 
 function doPost(e) {
   var lock = LockService.getScriptLock();
@@ -25,12 +34,12 @@ function doPost(e) {
 
     sheet.appendRow([
       new Date(),
-      data.name || '',
-      data.email || '',
-      data.company || '',
-      data.phone || '',
-      data.message || '',
-      data.source || 'MM-tool - Website Contact Form'
+      clean(data.name, 200),
+      clean(data.email, 200),
+      clean(data.company, 200),
+      clean(data.phone, 30),
+      clean(data.message, 5000),
+      clean(data.source || 'MM-tool - Website Contact Form', 100)
     ]);
 
     return ContentService

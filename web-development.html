@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Website development by DigiCreature Technologies, Chennai. Single-page sites from ₹15,000, e-commerce from ₹45,000. Mobile-first and SEO-ready.">
     <meta name="robots" content="noindex, follow">
@@ -49,7 +50,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Website Development | DigiCreature Technologies">
     <meta name="twitter:description" content="Affordable website development from ₹15,000. E-commerce from ₹45,000.">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Website Development","provider":{"@type":"Organization","name":"DigiCreature Technologies","url":"https://moneymindtool.com/","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"India"}},"description":"Professional website development services — single-page websites, multi-page business sites, and e-commerce stores.","areaServed":"India","offers":[{"@type":"Offer","name":"Single Page Website","price":"15000","priceCurrency":"INR","description":"One-page responsive website with contact form and SEO basics."},{"@type":"Offer","name":"E-Commerce Website","price":"45000","priceCurrency":"INR","description":"Full e-commerce store with product catalog, cart, payment gateway integration."}]}</script>
@@ -92,9 +94,9 @@
 
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -118,7 +120,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <span class="current">Web Development</span>
     </nav>
 
@@ -254,6 +256,7 @@
 
         <section class="mm-lead-form" id="leadFormWrap">
             <form id="leadForm" onsubmit="return handleLead(event)">
+                <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
                 <div class="mm-field">
                     <label for="leadName">Your Name *</label>
                     <input type="text" id="leadName" class="mm-input" required placeholder="e.g. Rahul Sharma">
@@ -280,12 +283,13 @@
                     <textarea id="leadMsg" placeholder="Brief description of your business and what you need..."></textarea>
                 </div>
                 <button type="submit" class="mm-btn">Submit Enquiry</button>
+                <p id="leadError" role="alert" style="color:#B91C1C;margin-top:12px;display:none"></p>
             </form>
             <div id="leadSuccess">
                 <div style="font-size:2.5rem;margin-bottom:12px">✓</div>
                 <h3 style="color:var(--navy);margin-bottom:8px">Thank You!</h3>
                 <p style="color:var(--text-muted)">We have received your enquiry and will get back to you within 24 hours at the email address you provided.</p>
-                <a href="index.html" class="mm-btn mm-btn-secondary" style="margin-top:16px">Back to Home</a>
+                <a href="./" class="mm-btn mm-btn-secondary" style="margin-top:16px">Back to Home</a>
             </div>
         </section>
 
@@ -390,13 +394,13 @@
         var msg = document.getElementById('leadMsg').value.trim();
         if (!name || !email || !phone) return false;
 
-        if (typeof gtag === 'function') {
-            gtag('event', 'generate_lead', {
-                event_category: 'Web Development',
-                event_label: plan,
-                value: plan === 'ecommerce' ? 45000 : plan === 'business' ? 30000 : 15000
-            });
-        }
+        if (document.querySelector('#leadForm [name=website]').value) return false; // filled only by bots
+
+        var btn = document.querySelector('#leadForm button[type=submit]');
+        var error = document.getElementById('leadError');
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        error.style.display = 'none';
 
         var payload = {
             name: name,
@@ -407,16 +411,22 @@
             source: 'MM-tool - Web Dev Enquiry'
         };
 
-        fetch('https://script.google.com/macros/s/AKfycbyUP784zh1p-F8PgsunZvzGX5hiLTyJlHflbDfrOREp586GtLTkpU1sAFIT030yrrjQ/exec', {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        }).then(function () {
+        sendForm(payload).then(function () {
             document.getElementById('leadForm').classList.add('hidden');
             document.getElementById('leadSuccess').classList.add('show');
+            if (typeof gtag === 'function') {
+                gtag('event', 'generate_lead', {
+                    event_category: 'Web Development',
+                    event_label: plan,
+                    value: plan === 'ecommerce' ? 45000 : plan === 'business' ? 30000 : 15000
+                });
+            }
         }).catch(function () {
-            alert('Something went wrong. Please email us at supportmoneymindtool@gmail.com');
+            error.textContent = 'We could not confirm that your message was sent. Please email us at supportmoneymindtool@gmail.com';
+            error.style.display = 'block';
+        }).finally(function () {
+            btn.disabled = false;
+            btn.textContent = 'Submit Enquiry';
         });
         return false;
     }

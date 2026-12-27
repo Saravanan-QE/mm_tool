@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Check tax on your salary under the new regime: FY 2026-27 slabs, ₹75,000 standard deduction and ₹12 lakh rebate. Compare old vs new regime in seconds.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -50,10 +51,11 @@
     <meta name="twitter:title" content="Income Tax Calculator FY 2026-27: New Regime Slabs &amp; Deductions">
     <meta name="twitter:description" content="Check tax on your salary under the new regime: FY 2026-27 slabs, ₹75,000 standard deduction and ₹12 lakh rebate. Compare old vs new regime in seconds.">
     <meta name="twitter:image" content="https://moneymindtool.com/assets/og-image.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
     <style>
         .chart-container { max-width: 600px; margin: 20px auto; height: 300px; max-height: 300px; }
         @media (max-width: 768px) { .chart-container { max-width: 100%; height: 250px; max-height: 250px; } }
@@ -67,9 +69,9 @@
 <body>
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -121,7 +123,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <a href="all-calculators.html">Calculators</a><span class="sep">/</span>
         <span class="current">Income Tax Calculator</span>
     </nav>
@@ -537,7 +539,7 @@
         let taxChart;
         window.onload = function () {
             const ctx = document.getElementById('taxChart')?.getContext('2d');
-            if (ctx) {
+            if (ctx && typeof Chart !== 'undefined') {
                 try {
                     taxChart = new Chart(ctx, chartConfig);
                 } catch (e) {
@@ -867,8 +869,8 @@
                         <div><span>Standard Deduction (New)</span><span>₹${formatIndianNumber(standardDeductionNew)}</span></div>
                     `;
 
-                    taxChart.data.datasets[0].data = [oldTax, newTax];
-                    taxChart.data.labels = ['Old Regime', 'New Regime'];
+                    if (taxChart) taxChart.data.datasets[0].data = [oldTax, newTax];
+                    if (taxChart) taxChart.data.labels = ['Old Regime', 'New Regime'];
                     document.querySelector('.chart-container').style.display = 'block';
                 } else if (taxRegime === 'new') {
                     headline = `₹${formatIndianNumber(newTax)}`;
@@ -900,9 +902,8 @@
                 document.getElementById('taxHeadline').textContent = headline;
                 document.getElementById('taxResult').innerHTML = resultHtml;
 
-                taxChart.data.datasets[0].data = [oldTax, newTax];
-                taxChart.update();
-
+                if (taxChart) taxChart.data.datasets[0].data = [oldTax, newTax];
+                if (taxChart) taxChart.update();
                 resultsCard.classList.remove('hidden');
                 if (calcButton) calcButton.classList.remove('loading');
 
@@ -940,8 +941,8 @@
             const calcButton = document.getElementById('calcButton');
             if (calcButton) calcButton.disabled = true;
             if (taxChart) {
-                taxChart.data.datasets[0].data = [0, 0];
-                taxChart.update();
+                if (taxChart) taxChart.data.datasets[0].data = [0, 0];
+                if (taxChart) taxChart.update();
             }
             updateProgress();
             handleRegimeChange(); // Also resets visibility of sections
