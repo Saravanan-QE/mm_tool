@@ -1,3 +1,14 @@
+/* One address per page: GitHub Pages also serves /sip and /index.html, so send
+   those to the canonical URL. Query strings and #anchors are kept. */
+(function () {
+    var link = document.querySelector('link[rel="canonical"]');
+    if (!link || location.hostname !== 'moneymindtool.com') return;
+    var target = new URL(link.href);
+    if (target.origin === location.origin && target.pathname !== location.pathname) {
+        location.replace(target.pathname + location.search + location.hash);
+    }
+})();
+
 function openModal(id) {
     document.getElementById(id).classList.add('show');
     if (typeof gtag === 'function') gtag('event', 'open_modal', { event_category: 'Modal', event_label: id });
@@ -93,3 +104,20 @@ document.addEventListener('keydown', e => {
         run();
     }
 })();
+
+/* ── Form delivery (contact.html, web-development.html) ─────────────────────
+   Resolves only when the Google Apps Script confirms the row was saved.
+   Sent as text/plain so the browser needs no preflight, which Apps Script
+   cannot answer. */
+function sendForm(payload) {
+    var timeout = new AbortController();
+    var timer = setTimeout(function () { timeout.abort(); }, 20000);
+    return fetch('https://script.google.com/macros/s/AKfycbyUP784zh1p-F8PgsunZvzGX5hiLTyJlHflbDfrOREp586GtLTkpU1sAFIT030yrrjQ/exec', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+        signal: timeout.signal
+    })
+    .then(function (res) { return res.json(); })
+    .then(function (data) { if (data.result !== 'success') throw new Error(data.error || 'not saved'); })
+    .finally(function () { clearTimeout(timer); });
+}

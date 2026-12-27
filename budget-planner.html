@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Free monthly budget calculator for India. Enter salary and household expenses by category to see where your money goes, with a guide to the 50/30/20 rule.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -50,10 +51,11 @@
     <meta name="twitter:title" content="Monthly Budget Calculator India: 50/30/20 Salary Planner">
     <meta name="twitter:description" content="Free monthly budget calculator for India. Enter salary and household expenses by category to see where your money goes, with a guide to the 50/30/20 rule.">
     <meta name="twitter:image" content="https://moneymindtool.com/assets/og-image.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
 
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Monthly Budget Planner Calculator","description":"Free monthly budget planner for India. Track income vs expenses by category. Plan your budget for FY 2026-27 instantly.","url":"https://moneymindtool.com/budget-planner.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","inLanguage":"en-IN","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"Budget Planner","item":"https://moneymindtool.com/budget-planner.html"}]}</script>
@@ -65,9 +67,9 @@
 
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -91,7 +93,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <a href="all-calculators.html">Calculators</a><span class="sep">/</span>
         <span class="current">Budget Planner</span>
     </nav>
@@ -397,7 +399,7 @@
 
         function updateChart(categories) {
             const ctx = document.getElementById('budgetChart');
-            if (!ctx) return;
+            if (!ctx || typeof Chart === 'undefined') return; // chart library may be blocked
 
             if (budgetChart) budgetChart.destroy();
 

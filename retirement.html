@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Find how much corpus you need to retire in India. Enter age and monthly expenses to get your inflation-adjusted target, pension estimate and savings gap.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -50,10 +51,11 @@
     <meta name="twitter:title" content="Retirement Calculator India: Corpus Needed &amp; Monthly Pension">
     <meta name="twitter:description" content="Find how much corpus you need to retire in India. Enter age and monthly expenses to get your inflation-adjusted target, pension estimate and savings gap.">
     <meta name="twitter:image" content="https://moneymindtool.com/assets/og-image.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
 
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Retirement Planning Calculator India FY 2026-27","description":"Calculate your retirement corpus, monthly pension, and shortfall for FY 2026-27 in India, with inflation and return adjustments.","url":"https://moneymindtool.com/retirement.html","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-26","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"},"publisher":{"@type":"Organization","name":"MoneyMindTool","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"}},"inLanguage":"en-IN"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://moneymindtool.com/all-calculators.html"},{"@type":"ListItem","position":3,"name":"Retirement Planning Calculator","item":"https://moneymindtool.com/retirement.html"}]}</script>
@@ -66,9 +68,9 @@
 
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -120,7 +122,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <a href="all-calculators.html">Calculators</a><span class="sep">/</span>
         <span class="current">Retirement Planning Calculator</span>
     </nav>

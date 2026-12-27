@@ -29,8 +29,9 @@
         var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
-    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="EPF Calculator India 2026 - estimate PF maturity at 8.25% p.a. Free FY 2026-27 tool with employer/employee contribution split & 80C savings. Try instantly!">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -51,7 +52,8 @@
     <meta name="twitter:title" content="EPF Calculator India 2026 - PF Maturity at 8.25%">
     <meta name="twitter:description" content="Free PF maturity calculator with contribution split for FY 2026-27.">
     <meta name="twitter:image" content="https://moneymindtool.com/assets/og-image.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
 
@@ -63,9 +65,9 @@
 <body>
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -117,7 +119,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <a href="all-calculators.html">Calculators</a><span class="sep">/</span>
         <span class="current">EPF Calculator</span>
     </nav>

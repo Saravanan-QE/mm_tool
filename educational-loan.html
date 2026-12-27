@@ -30,6 +30,7 @@
         j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-W3MR5ZGL');</script>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Calculate education loan EMI with moratorium interest, total repayment and Section 80E tax savings. Includes PM-Vidyalaxmi and CSIS subsidy for students.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -50,10 +51,11 @@
     <meta name="twitter:title" content="Education Loan EMI Calculator: Interest, Moratorium &amp; 80E">
     <meta name="twitter:description" content="Calculate education loan EMI with moratorium interest, total repayment and Section 80E tax savings. Includes PM-Vidyalaxmi and CSIS subsidy for students.">
     <meta name="twitter:image" content="https://moneymindtool.com/assets/og-image.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <link rel="stylesheet" href="theme.css">
     <script src="modals.js" defer></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
     <style>
         .results { color: #fff; font-size: 1rem; line-height: 1.85; text-align: center; }
         .results strong { color: var(--emerald); }
@@ -90,9 +92,9 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3MR5ZGL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="mm-header">
         <div class="mm-nav-wrap">
-            <a href="index.html" class="mm-logo">Money<span>Mind</span>Tool</a>
+            <a href="./" class="mm-logo">Money<span>Mind</span>Tool</a>
             <nav class="mm-nav" aria-label="Primary">
-                <a href="index.html">Home</a>
+                <a href="./">Home</a>
                 <a href="blog.html" class="mm-mobile-hide">Blog</a>
                 <div class="mm-dropdown">
                     <button aria-haspopup="true">Calculators ▾</button>
@@ -144,7 +146,7 @@
     </header>
 
     <nav class="mm-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="./">Home</a><span class="sep">/</span>
         <a href="all-calculators.html">Calculators</a><span class="sep">/</span>
         <span class="current">Education Loan EMI Calculator</span>
     </nav>
@@ -463,7 +465,7 @@
         let emiChart;
         window.onload = function () {
             const ctx = document.getElementById('emiChart')?.getContext('2d');
-            if (ctx) emiChart = new Chart(ctx, chartConfig);
+            if (ctx && typeof Chart !== 'undefined') emiChart = new Chart(ctx, chartConfig);
 
             updateProgress();
             validateInputs();
@@ -661,8 +663,8 @@
                     Annual EMI Cost: ₹${formatIndianNumber(finalEMI * 12)}
                 `;
 
-                emiChart.data.datasets[0].data = [amount, totalInterest];
-                emiChart.update();
+                if (emiChart) emiChart.data.datasets[0].data = [amount, totalInterest];
+                if (emiChart) emiChart.update();
 
                 const schedule = generateRepaymentSchedule(finalPrincipal, effectiveRate, repaymentMonths, finalEMI);
                 const tbody = document.getElementById('scheduleTable');
@@ -724,8 +726,8 @@
             document.querySelector('.toggle-schedule').textContent = 'Show Repayment Schedule';
             document.getElementById('calcButton').disabled = true;
             document.getElementById('scheduleTable').innerHTML = '';
-            emiChart.data.datasets[0].data = [0, 0];
-            emiChart.update();
+            if (emiChart) emiChart.data.datasets[0].data = [0, 0];
+            if (emiChart) emiChart.update();
             updateProgress();
             validateInputs();
         }
