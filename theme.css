@@ -342,6 +342,7 @@ main.mm-main {
 .mm-table th { background: var(--bg-2); color: var(--navy); font-weight: 600; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .mm-table tr:hover td { background: var(--bg); }
 .mm-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .mm-table-tight { font-size: 0.8rem; } .mm-table-tight th, .mm-table-tight td { padding: 8px 4px; font-size: inherit; } .mm-table-tight th { font-size: 0.72rem; letter-spacing: 0; } }
 .mm-table .highlight { background: rgba(16,185,129,0.08); font-weight: 700; color: var(--emerald-3); }
 
 /* FAQ */
