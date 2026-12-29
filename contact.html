@@ -220,7 +220,6 @@
             status.style.display = 'block';
             return false;
         }
-        if (document.querySelector('#contactForm [name=website]').value) return false; // filled only by bots
 
         btn.disabled = true;
         btn.textContent = 'Sending...';
@@ -232,7 +231,9 @@
             phone: phone,
             company: company,
             message: '[' + subject + '] ' + message,
-            source: 'MM-tool - Website Contact Form'
+            source: 'MM-tool - Website Contact Form',
+            page: location.pathname,
+            website: document.querySelector('#contactForm [name=website]').value
         };
 
         sendForm(payload)

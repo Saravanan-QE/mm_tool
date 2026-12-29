@@ -106,10 +106,14 @@ document.addEventListener('keydown', e => {
 })();
 
 /* ── Form delivery (contact.html, web-development.html) ─────────────────────
-   Resolves only when the Google Apps Script confirms the row was saved.
+   Resolves only when the Google Apps Script confirms the row was saved. The
+   Digicreature site shares this URL and its script replies `ok: true`, so both
+   replies count. See apps-script-setup.gs.
    Sent as text/plain so the browser needs no preflight, which Apps Script
    cannot answer. */
 function sendForm(payload) {
+    // Hidden field that only bots fill in. The script checks it too, for posts that skip this page.
+    if (payload.website) return Promise.reject(new Error('rejected'));
     var timeout = new AbortController();
     var timer = setTimeout(function () { timeout.abort(); }, 20000);
     return fetch('https://script.google.com/macros/s/AKfycbyUP784zh1p-F8PgsunZvzGX5hiLTyJlHflbDfrOREp586GtLTkpU1sAFIT030yrrjQ/exec', {
@@ -118,6 +122,6 @@ function sendForm(payload) {
         signal: timeout.signal
     })
     .then(function (res) { return res.json(); })
-    .then(function (data) { if (data.result !== 'success') throw new Error(data.error || 'not saved'); })
+    .then(function (data) { if (data.result !== 'success' && data.ok !== true) throw new Error(data.error || 'not saved'); })
     .finally(function () { clearTimeout(timer); });
 }

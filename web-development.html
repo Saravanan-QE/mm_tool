@@ -338,14 +338,6 @@
             </div>
         </div>
     </div>
-    <div id="privacyModal" class="mm-modal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
-        <div class="mm-modal-content">
-            <button class="mm-modal-close" onclick="closeModal('privacyModal')" aria-label="Close">×</button>
-            <h3 id="privacyModalTitle">Privacy Policy</h3>
-            <p>At MoneyMindTool we prioritise your privacy. We collect minimal data, such as anonymised usage statistics via Google Analytics to improve user experience. If you contact us via email or enquiry form, we store your details securely and use them only to respond to your queries. We do not share your data with third parties unless required by law. Contact: <a href="mailto:supportmoneymindtool@gmail.com">supportmoneymindtool@gmail.com</a>.</p>
-        </div>
-    </div>
-
     <footer class="mm-footer">
         <div class="mm-footer-grid">
             <div>
@@ -394,8 +386,6 @@
         var msg = document.getElementById('leadMsg').value.trim();
         if (!name || !email || !phone) return false;
 
-        if (document.querySelector('#leadForm [name=website]').value) return false; // filled only by bots
-
         var btn = document.querySelector('#leadForm button[type=submit]');
         var error = document.getElementById('leadError');
         btn.disabled = true;
@@ -408,7 +398,9 @@
             phone: phone,
             company: '',
             message: '[Web Dev – ' + plan + '] ' + (msg || '(no message)'),
-            source: 'MM-tool - Web Dev Enquiry'
+            source: 'MM-tool - Web Dev Enquiry',
+            page: location.pathname,
+            website: document.querySelector('#leadForm [name=website]').value
         };
 
         sendForm(payload).then(function () {
