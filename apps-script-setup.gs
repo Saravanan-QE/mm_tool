@@ -1,26 +1,18 @@
 /**
  * Form backend for BOTH moneymindtool.com and the Digicreature site.
  * Both sites post to the same web app URL, and a URL runs only one script,
- * so keep one deployed copy and do not deploy a different version from
- * the other repository.
+ * so do not deploy a different version from the other repository.
  *
- * BEFORE REPLACING the live script: save a copy of it, and carry over anything
- * it does that this file does not (for example, email notifications).
- *
- * Setup:
- *   1. In the leads spreadsheet: Extensions > Apps Script, paste this file.
- *      If the script is not attached to a spreadsheet, add a script property
- *      named SHEET_ID (Project Settings > Script properties). Do not write the
- *      ID in this public file.
- *   2. Run setup() once to approve access and create the "Website Leads" tab.
- *   3. Deploy > Manage deployments > Edit > New version. This keeps the URL
- *      both sites use. (Execute as: Me. Who has access: Anyone.)
+ * To update the live script:
+ *   1. In the leads spreadsheet: Extensions > Apps Script. Keep a copy of the
+ *      old code, then replace it with this file and save.
+ *   2. Deploy > Manage deployments > Edit > New version > Deploy.
+ *      This keeps the URL both sites use.
  *
  * Errors appear in the Apps Script editor under Executions.
  */
 
-var TAB_NAME = 'Website Leads'; // its own tab, so older tabs keep their columns
-var HEADERS = ['Timestamp', 'Source', 'Name', 'Email', 'Phone', 'Company', 'Message', 'Page', 'Referrer'];
+var HEADERS = ['Timestamp', 'Name', 'Email', 'Company', 'Phone', 'Message', 'Source'];
 var MAX_PER_MINUTE = 20; // for both sites together; Apps Script cannot see visitor IPs
 
 function doPost(e) {
@@ -36,16 +28,15 @@ function doPost(e) {
       return reply(false, 'Too many messages, try again later');
     }
 
-    getSheet().appendRow([
+    var isChatbot = /chatbot/i.test(data.source);
+    getSheet(isChatbot ? 'Chat Leads' : 'Form Leads').appendRow([
       new Date(),
-      clean(data.source || 'Unknown', 100),
       clean(data.name, 200),
       clean(data.email, 200),
-      clean(data.phone, 30),
       clean(data.company, 200),
+      clean(data.phone, 30),
       clean(data.message, 5000),
-      clean(data.page, 300),
-      clean(data.referrer, 300)
+      clean(data.source, 100)
     ]);
     return reply(true);
   } catch (err) {
@@ -65,9 +56,9 @@ function check(data) {
   if (!data || typeof data !== 'object') return 'Invalid request';
   if (data.website) return 'Rejected'; // hidden field that only bots fill in
   if (!String(data.name || '').trim()) return 'Name is required';
-  var email = String(data.email || '').trim();
   var digits = String(data.phone || '').replace(/\D/g, '');
-  var emailOk = email.length <= 200 && /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(email);
+  // Loose on purpose: chatbot visitors type things like "my email is a@b.com".
+  var emailOk = /[^\s@]@[^\s@]+\.[^\s@]/.test(String(data.email || '').slice(0, 200));
   var phoneOk = digits.length >= 7 && digits.length <= 15;
   return emailOk || phoneOk ? '' : 'A valid email or phone is required';
 }
@@ -88,13 +79,13 @@ function overLimit() {
   return false;
 }
 
-function getSheet() {
-  var id = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
-  var ss = id ? SpreadsheetApp.openById(id) : SpreadsheetApp.getActiveSpreadsheet();
-  var sheet = ss.getSheetByName(TAB_NAME) || ss.insertSheet(TAB_NAME);
-  if (sheet.getLastRow() === 0) {
+/** Creates the tab if someone has renamed or deleted it, so no lead is lost. */
+function getSheet(name) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName(name);
+  if (!sheet) {
+    sheet = ss.insertSheet(name);
     sheet.appendRow(HEADERS);
-    sheet.setFrozenRows(1);
   }
   return sheet;
 }
@@ -106,9 +97,4 @@ function reply(ok, error) {
   return ContentService
     .createTextOutput(JSON.stringify(body))
     .setMimeType(ContentService.MimeType.JSON);
-}
-
-/** Run once from the editor to approve access and create the tab. */
-function setup() {
-  getSheet();
 }
