@@ -58,7 +58,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
     <script src="modals.js" defer></script>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Financial Calculators for India","description":"Free financial calculators for FY 2026-27, including income tax, fixed deposit, SIP, and loan EMI calculators tailored for Indian users.","url":"https://moneymindtool.com/","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2026-12-27","inLanguage":"en-IN","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Financial Calculators for India","description":"Free financial calculators for FY 2026-27, including income tax, fixed deposit, SIP, and loan EMI calculators tailored for Indian users.","url":"https://moneymindtool.com/","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"datePublished":"2025-09-01","dateModified":"2027-01-02","inLanguage":"en-IN","author":{"@type":"Organization","name":"MoneyMindTool Editorial Team","url":"https://moneymindtool.com/"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MoneyMindTool","url":"https://moneymindtool.com/","logo":{"@type":"ImageObject","url":"https://moneymindtool.com/assets/logo.png"},"address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"India"},"contactPoint":{"@type":"ContactPoint","email":"supportmoneymindtool@gmail.com"},"foundingDate":"2025-01-15","foundingLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"India"}},"knowsAbout":["Income Tax India","Mutual Fund Investment","Personal Finance","Loan EMI Calculation","Retirement Planning","GST India","PPF","NPS"],"sameAs":["https://twitter.com/moneymindtool","https://www.linkedin.com/company/moneymindtool"]}</script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moneymindtool.com/"}]}
@@ -300,6 +300,36 @@
             <a href="all-calculators.html" class="mm-btn">View All Calculators</a>
         </section>
 
+        <section class="mm-card" id="upcoming-2027">
+            <h2>Coming Up in 2027</h2>
+            <p>Dates that could affect your tax, loans and savings. Checked on 2 January 2027; expected dates can change.</p>
+            <div class="mm-table-wrap">
+                <table class="mm-table mm-table-tight">
+                    <thead><tr><th>Date</th><th>What</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr data-until="2027-02-01"><td><strong>1 Feb</strong></td><td>Union Budget 2027-28<br><small>Any new tax slabs or limits are announced here. <a href="income-tax.html">Income Tax Calculator</a></small></td><td>Usual date, not yet officially confirmed</td></tr>
+                        <tr data-until="2027-02-05"><td><strong>3–5 Feb</strong></td><td>RBI policy meeting<br><small>The repo rate is 6.00%. A change can move your EMI. <a href="emi-calculator.html">EMI Calculator</a></small></td><td>Confirmed by RBI</td></tr>
+                        <tr data-until="2027-03-15"><td><strong>15 Mar</strong></td><td>Final advance tax instalment<br><small>100% of the year’s advance tax is due, if you owe ₹10,000 or more after TDS. <a href="income-tax.html">Income Tax Calculator</a></small></td><td>Fixed by law</td></tr>
+                        <tr data-until="2027-03-31"><td><strong>31 Mar</strong></td><td>Tax year 2026-27 ends<br><small>Last day for Old Regime 80C investments, and for the minimum PPF and SSY deposits. <a href="ppf.html">PPF Calculator</a></small></td><td>Fixed by law</td></tr>
+                        <tr data-until="2027-03-31"><td><strong>Around 31 Mar</strong></td><td>Small savings rates for April–June<br><small>PPF, SSY, NSC and SCSS rates are reviewed every quarter. <a href="blog/small-savings-interest-rates-oct-dec-2026.html">Current rates</a></small></td><td>Expected</td></tr>
+                        <tr data-until="2027-05-03"><td><strong>Around 3 May</strong></td><td>8th Pay Commission report<br><small>Its 18-month term ends then. No salary or pension figures have been announced. <a href="blog/da-hike-63-percent-8th-pay-commission.html">DA and pay guide</a></small></td><td>Expected</td></tr>
+                        <tr data-until="2027-07-31"><td><strong>31 Jul</strong></td><td>Income tax return: most salaried people<br><small>For income earned in tax year 2026-27. Non-audit business returns are due 31 August. <a href="blog/itr-filing-2026.html">ITR guide</a></small></td><td>Current law</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><small>Sources: <a href="https://www.rbi.org.in/functions/monetary-policy/overview" target="_blank" rel="noopener">RBI meeting schedule</a>, <a href="https://www.taxmann.com/post/blog/advance-tax-income-tax-act-2025" target="_blank" rel="noopener">advance tax dates</a>, <a href="https://www.thrive2comply.com/acts/income-tax-act-2025/section-263" target="_blank" rel="noopener">return due dates</a>.</small></p>
+            <script>
+                // Drop rows whose date has passed, and the section once all have.
+                (function () {
+                    var box = document.getElementById('upcoming-2027');
+                    box.querySelectorAll('[data-until]').forEach(function (row) {
+                        if (new Date() > new Date(row.getAttribute('data-until') + 'T23:59:59+05:30')) row.remove();
+                    });
+                    if (!box.querySelector('[data-until]')) box.remove();
+                })();
+            </script>
+        </section>
+
         <section class="mm-section-head">
             <h2>Featured Insights</h2>
             <p>Expert guides on tax planning, investments, and savings for Indian users.</p>
@@ -308,13 +338,13 @@
         <!-- FEATURED-INSIGHTS:START (generated by scripts/build_featured_insights.py) -->
         <section class="mm-blog-grid">
             <article class="mm-blog-card">
-                <span class="tag">Small Savings · Updated Dec 2026</span>
-                <h3>Small Savings Rates Oct–Dec 2026: PPF, SSY, SCSS, NSC, KVP</h3>
-                <p>Small savings rates for Oct–Dec 2026 are unchanged: PPF 7.1%, SSY 8.2%, SCSS 8.2%, NSC 7.7%. Worked examples, how to choose, and what to watch for Jan–Mar 2027.</p>
+                <span class="tag">Small Savings · Updated Jan 2027</span>
+                <h3>Small Savings Rates Jan–Mar 2027: PPF, SSY, SCSS, NSC, KVP</h3>
+                <p>Small savings rates for Jan–Mar 2027 are unchanged: PPF 7.1%, SSY 8.2%, SCSS 8.2%, NSC 7.7%. Worked examples, how to choose, and what to watch for Apr–Jun 2027.</p>
                 <a href="blog/small-savings-interest-rates-oct-dec-2026.html">Read more &rarr;</a>
             </article>
             <article class="mm-blog-card">
-                <span class="tag">Salary &amp;amp; Labour · Updated Dec 2026</span>
+                <span class="tag">Salary &amp; Labour · Updated Dec 2026</span>
                 <h3>Statutory Bonus Under Code on Wages: 8.33%–20% &amp; Calculation</h3>
                 <p>Statutory bonus under the Code on Wages: who is eligible, the 8.33% minimum and 20% cap, bonus ceilings, and worked ₹ examples of how to calculate it.</p>
                 <a href="blog/bonus-calculation-code-on-wages.html">Read more &rarr;</a>
@@ -332,28 +362,22 @@
                 <a href="blog/da-hike-63-percent-8th-pay-commission.html">Read more &rarr;</a>
             </article>
             <article class="mm-blog-card">
-                <span class="tag">Salary &amp;amp; Tax · Dec 2026</span>
+                <span class="tag">Salary &amp; Tax · Dec 2026</span>
                 <h3>Full and Final Settlement Under Labour Codes: Timelines &amp; Tax</h3>
                 <p>F&amp;F under the labour codes: wages within 2 working days, gratuity within 30 days, the 50% wage rule, a sample settlement, and how each component is taxed.</p>
                 <a href="blog/full-and-final-settlement-labour-codes.html">Read more &rarr;</a>
             </article>
             <article class="mm-blog-card">
-                <span class="tag">Salary &amp;amp; Tax · Dec 2026</span>
+                <span class="tag">Salary &amp; Tax · Dec 2026</span>
                 <h3>Leave Encashment Tax: ₹25 Lakh Limit &amp; How to Calculate</h3>
                 <p>How leave encashment is taxed in India: fully taxable in service, exempt on exit up to the least of four limits with a ₹25 lakh lifetime cap. Worked examples.</p>
                 <a href="blog/leave-encashment-tax-rules.html">Read more &rarr;</a>
             </article>
             <article class="mm-blog-card">
-                <span class="tag">Salary &amp;amp; Labour · Dec 2026</span>
+                <span class="tag">Salary &amp; Labour · Dec 2026</span>
                 <h3>Notice Period &amp; Notice Pay in India: Buyout, Recovery, Tax, GST</h3>
                 <p>How notice period buyout and recovery work in India, with ₹ examples on basic vs gross pay, tax on notice pay, why GST does not apply, and a checklist.</p>
                 <a href="blog/notice-period-pay-rules.html">Read more &rarr;</a>
-            </article>
-            <article class="mm-blog-card">
-                <span class="tag">Guide · Updated Dec 2026</span>
-                <h3>Free Financial Calculators vs Spreadsheets</h3>
-                <p>Why financial calculators beat Excel spreadsheets for personal finance in India: more accurate and faster, with real SIP, EMI and tax examples.</p>
-                <a href="blog/free-calculators-vs-spreadsheets.html">Read more &rarr;</a>
             </article>
         </section>
         <!-- FEATURED-INSIGHTS:END -->

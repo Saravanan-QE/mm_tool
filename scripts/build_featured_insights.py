@@ -71,7 +71,7 @@ def render(rows):
             stamp = "Updated " + stamp
         lines += [
             '            <article class="mm-blog-card">',
-            f'                <span class="tag">{html.escape(r["cat"])} · {stamp}</span>',
+            f'                <span class="tag">{html.escape(html.unescape(r["cat"]))} · {stamp}</span>',
             f'                <h3>{r["title"]}</h3>',
             f'                <p>{r["desc"]}</p>',
             f'                <a href="{r["href"]}">Read more &rarr;</a>',
